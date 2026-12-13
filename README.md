@@ -89,7 +89,7 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 <sub>Updated 2026-11-15 04:02 JST</sub>
 
 <details>
-<summary>Skills / スキル — 71 guides</summary>
+<summary>Experience &amp; skills / 経歴とスキル</summary>
 
 <!-- skills:start -->
 
