@@ -99,9 +99,9 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 
 | Area / 分野 | Question / 問い | Key result / 主な結果 | Case study / 事例 |
 |---|---|---|---|
-| AI agent operations / AIエージェントの運用 | What breaks first when several coding agents share one backlog unattended? / 無人で回すと何が最初に壊れるか | A retry policy bug caused 1,456 failed runs in two days; pausing the queue until the limit reset cut failures to 46 (Nov) and 3 (Dec 1–13). / 再試行の方針の誤りで 2 日に 1,456 回失敗。解除時刻まで止める形にして 46 回・3 回へ | [agents.md](docs/experience/agents.md) |
-| Local LLMs & retrieval / ローカルLLMと検索 | Does a retrieval change still help on unseen questions? / 改良は未見の問いでも効くか | Pre-registered test on 57 new pairs: one change rejected (ΔMRR −0.009), one passed statistically (+0.036, Holm p = 0.047) but was not adopted on cost. / 事前登録の検定で 1 つ不採用、1 つは統計は通過したが費用で未採用 | [local-llm.md](docs/experience/local-llm.md) |
-| Generative & classical ML / 生成モデルと機械学習 | Can open-weight video models reach film-like first-person shots under licence and budget limits? / 公開重みで映画的な一人称に届くか | 21 of 64 clips accepted over five rounds; a systematic orientation failure (5 of 5) led to switching from text-to-video to image-to-video. / 5 回で 64 本中 21 本を採用。系統的な失敗から制御の方法を替えた | [ml.md](docs/experience/ml.md) |
+| AI agent operations / AIエージェントの運用 | What breaks first when several coding agents share one backlog unattended? / 無人で回すと何が最初に壊れるか | A retry policy bug caused 1,456 failed runs in two days; pausing the queue until the limit reset cut failures to 46 (Nov) and 3 (Dec 1–13). / 再試行の方針の誤りで 2 日に 1,456 回失敗。解除時刻まで止める形にして 46 回・3 回へ | [experience-agents.md](docs/experience-agents.md) |
+| Local LLMs & retrieval / ローカルLLMと検索 | Does a retrieval change still help on unseen questions? / 改良は未見の問いでも効くか | Pre-registered test on 57 new pairs: one change rejected (ΔMRR −0.009), one passed statistically (+0.036, Holm p = 0.047) but was not adopted on cost. / 事前登録の検定で 1 つ不採用、1 つは統計は通過したが費用で未採用 | [experience-local-llm.md](docs/experience-local-llm.md) |
+| Generative & classical ML / 生成モデルと機械学習 | Can open-weight video models reach film-like first-person shots under licence and budget limits? / 公開重みで映画的な一人称に届くか | 21 of 64 clips accepted over five rounds; a systematic orientation failure (5 of 5) led to switching from text-to-video to image-to-video. / 5 回で 64 本中 21 本を採用。系統的な失敗から制御の方法を替えた | [experience-ml.md](docs/experience-ml.md) |
 
 ```mermaid
 xychart-beta

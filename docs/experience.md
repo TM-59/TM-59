@@ -5,9 +5,9 @@ Three case studies behind the "Experience" section of the profile README. Each o
 
 | Case study / 事例 | Question / 問い | Main evidence / 主な根拠 |
 |---|---|---|
-| [AI agent operations](agents.md) / AIエージェントの運用 | Can several coding agents share one backlog without collisions, and what breaks first? / 複数のエージェントが1つの作業の山を衝突なく回せるか、何が最初に壊れるか | Monthly run outcomes, incident timeline / 月ごとの実行結果、障害の時系列 |
-| [Local LLMs and retrieval](local-llm.md) / ローカルLLMと検索 | Does a retrieval change help on unseen questions, under a pre-registered test? / 検索の改良は、事前登録した検定で未見の問いにも効くか | Pre-registered evaluation (57 new pairs, Holm-corrected) / 事前登録の評価 |
-| [Generative and classical ML](ml.md) / 生成モデルと機械学習 | Can open-weight video models reach film-like shots under licence and budget limits? / 公開重みの動画モデルで、ライセンスと予算の制約のもと映画的な絵に届くか | Acceptance rate per round, failure taxonomy, MLflow runs / 回ごとの採用率、失敗の分類、MLflowの実行 |
+| [AI agent operations](experience-agents.md) / AIエージェントの運用 | Can several coding agents share one backlog without collisions, and what breaks first? / 複数のエージェントが1つの作業の山を衝突なく回せるか、何が最初に壊れるか | Monthly run outcomes, incident timeline / 月ごとの実行結果、障害の時系列 |
+| [Local LLMs and retrieval](experience-local-llm.md) / ローカルLLMと検索 | Does a retrieval change help on unseen questions, under a pre-registered test? / 検索の改良は、事前登録した検定で未見の問いにも効くか | Pre-registered evaluation (57 new pairs, Holm-corrected) / 事前登録の評価 |
+| [Generative and classical ML](experience-ml.md) / 生成モデルと機械学習 | Can open-weight video models reach film-like shots under licence and budget limits? / 公開重みの動画モデルで、ライセンスと予算の制約のもと映画的な絵に届くか | Acceptance rate per round, failure taxonomy, MLflow runs / 回ごとの採用率、失敗の分類、MLflowの実行 |
 
 ## How the evidence was handled / 根拠の扱い
 
