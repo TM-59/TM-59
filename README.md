@@ -95,27 +95,24 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 
 ## Experience / 経歴 — AI agents, local LLMs, machine learning
 
-<sub>個人の開発環境で実際に設計・運用した内容です。企業での職歴ではありません。</sub>
+<sub>個人の開発環境での取り組み(企業での職歴ではない)。数値はすべて保存した実行の記録から取り、詳細と限界は各事例に書いた。</sub>
 
-### AI agent development / AIエージェントの開発・運用
+| Area / 分野 | Question / 問い | Key result / 主な結果 | Case study / 事例 |
+|---|---|---|---|
+| AI agent operations / AIエージェントの運用 | What breaks first when several coding agents share one backlog unattended? / 無人で回すと何が最初に壊れるか | A retry policy bug caused 1,456 failed runs in two days; pausing the queue until the limit reset cut failures to 46 (Nov) and 3 (Dec 1–13). / 再試行の方針の誤りで 2 日に 1,456 回失敗。解除時刻まで止める形にして 46 回・3 回へ | [agents.md](docs/experience/agents.md) |
+| Local LLMs & retrieval / ローカルLLMと検索 | Does a retrieval change still help on unseen questions? / 改良は未見の問いでも効くか | Pre-registered test on 57 new pairs: one change rejected (ΔMRR −0.009), one passed statistically (+0.036, Holm p = 0.047) but was not adopted on cost. / 事前登録の検定で 1 つ不採用、1 つは統計は通過したが費用で未採用 | [local-llm.md](docs/experience/local-llm.md) |
+| Generative & classical ML / 生成モデルと機械学習 | Can open-weight video models reach film-like first-person shots under licence and budget limits? / 公開重みで映画的な一人称に届くか | 21 of 64 clips accepted over five rounds; a systematic orientation failure (5 of 5) led to switching from text-to-video to image-to-video. / 5 回で 64 本中 21 本を採用。系統的な失敗から制御の方法を替えた | [ml.md](docs/experience/ml.md) |
 
-- **Multi-agent work queue:** Claude Code, Codex and GitHub Copilot pick tasks from shared work queues. Each task runs in its own git worktree; shared records are written under a file lock; tasks claimed by one agent are skipped by the others; runs blocked by usage limits resume automatically. / 複数のコーディングエージェントが共有の待ち行列から作業を取り、作業ごとに独立した worktree・記録の排他・取り合いの防止・利用上限からの自動再開で運用。
-- **Delegation design:** a coordinator splits work into issues small enough for one run, starts up to three agents in parallel, gives each a written brief (acceptance criteria, report format, cleanup checks), then re-verifies their reports against the actual repositories before accepting. / 1回で終わる大きさに分割し、最大3並列で委任。受入条件・報告形式・後片付けを明文化し、報告は実物で検収。
-- **Guardrails as code:** commit hooks reject lint-suppression comments; merges require green CI and keep every commit (no squash); daily checks flag pushed branches without pull requests, missing change records and runs over a time cap. / 抑制コメントの拒否、CI合格後のマージ、PRの無いブランチ・記録漏れ・長時間実行の日次検出を仕組みで強制。
-- **One source for agent instructions:** instruction files for each agent are generated from a single document, with a drift check that fails when an installed copy differs. / エージェントごとの指示文書を1つの正典から生成し、ずれを検査。
+```mermaid
+xychart-beta
+  title "Generated vs accepted video clips per round / 回ごとの生成と採用"
+  x-axis ["Round 1", "Round 2", "Round 3", "Round 4", "Round 5"]
+  y-axis "Clips" 0 --> 25
+  bar [6, 11, 16, 21, 10]
+  line [6, 3, 3, 9, 0]
+```
 
-### Local LLMs / ローカルLLMの活用
-
-- **CPU-only serving:** local models on a 32 GB workstation without a GPU, with a request queue that limits loaded models and unloads them when needed. / GPUなしの端末で、読み込むモデル数を制限する順番待ちを付けて運用。
-- **Retrieval over owned documents:** embeddings and indexes stay on the PC; two vector stores and two embedding models were compared on the same documents and questions; updates are incremental by content hash. / 端末内の検索。同じ文書・問いでベクトルDBと埋め込みモデルを比較し、差分更新。
-- **LLM as an evaluator:** a blind speaker-attribution test (a local model guesses who speaks each anonymised line) measured whether game characters have distinct voices; lines were rewritten until every one of seven seeds scored at least 10 of 12, with two seeds held out until the end. / 名前を伏せた台詞の話者をローカルLLMに当てさせ、人物の口調の書き分けを数値で検証(7つのseedすべてで12問中10以上、うち2つは最後まで未使用で過学習を確認)。
-
-### Machine learning & deep learning / 機械学習・ディープラーニング
-
-- **Open-weight generative models in production assets:** text-to-video (Wan 2.2 TI2V-5B), text-and-reference-to-image (FLUX.2 klein 4B) and music models run on rented notebook GPUs (L4 / A100) within a fixed budget. Licences were checked from the official model cards before use; gated, non-commercial and region-restricted models were excluded. Every clip and image was reviewed as a frame sheet and rejected when hands, faces or physics broke, or when the shot did not read as intended. / 公開重みの生成モデル(動画・画像・音楽)を予算内のクラウドGPUで実行。公式のライセンスを確認し、同意制・商用不可・地域制限のモデルは除外。全出力をコマの一覧で目視し、崩れや意図と違う物は不採用。
-- **Model lifecycle:** training, model registry, HTTP serving and drift detection with MLflow, verified on Databricks Free Edition. / MLflowで学習・登録・HTTP推論・ずれ検知を構築し、Databricks Free Editionで検証。
-- **Reasoning beyond correlation:** propositions checked with an SMT solver (Z3) for satisfiability, contradiction and entailment, and causal claims labelled as correlation, prediction or intervention, with identification by adjustment sets and Granger tests for prediction. / SMTソルバーで命題の充足・矛盾・含意を検査し、因果の主張を相関・予測・介入に区別して識別。
-
+<sub>Bars: generated. Line: accepted after frame-by-frame review. / 棒: 生成数、線: コマ単位の目視で採用した数。</sub>
 
 ## Skills / スキル
 
