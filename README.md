@@ -93,26 +93,28 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 
 <!-- skills:start -->
 
-## Experience / 経歴 — AI agents, local LLMs, machine learning
+## Experience / 経歴
 
-<sub>個人の開発環境での取り組み(企業での職歴ではない)。数値はすべて保存した実行の記録から取り、詳細と限界は各事例に書いた。</sub>
-
-| Area / 分野 | Question / 問い | Key result / 主な結果 | Case study / 事例 |
-|---|---|---|---|
-| AI agent operations / AIエージェントの運用 | What breaks first when several coding agents share one backlog unattended? / 無人で回すと何が最初に壊れるか | A retry policy bug caused 1,456 failed runs in two days; pausing the queue until the limit reset cut failures to 46 (Nov) and 3 (Dec 1–13). / 再試行の方針の誤りで 2 日に 1,456 回失敗。解除時刻まで止める形にして 46 回・3 回へ | [experience-agents.md](docs/experience-agents.md) |
-| Local LLMs & retrieval / ローカルLLMと検索 | Does a retrieval change still help on unseen questions? / 改良は未見の問いでも効くか | Pre-registered test on 57 new pairs: one change rejected (ΔMRR −0.009), one passed statistically (+0.036, Holm p = 0.047) but was not adopted on cost. / 事前登録の検定で 1 つ不採用、1 つは統計は通過したが費用で未採用 | [experience-local-llm.md](docs/experience-local-llm.md) |
-| Generative & classical ML / 生成モデルと機械学習 | Can open-weight video models reach film-like first-person shots under licence and budget limits? / 公開重みで映画的な一人称に届くか | 21 of 64 clips accepted over five rounds; a systematic orientation failure (5 of 5) led to switching from text-to-video to image-to-video. / 5 回で 64 本中 21 本を採用。系統的な失敗から制御の方法を替えた | [experience-ml.md](docs/experience-ml.md) |
-
-```mermaid
-xychart-beta
-  title "Generated vs accepted video clips per round / 回ごとの生成と採用"
-  x-axis ["Round 1", "Round 2", "Round 3", "Round 4", "Round 5"]
-  y-axis "Clips" 0 --> 25
-  bar [6, 11, 16, 21, 10]
-  line [6, 3, 3, 9, 0]
-```
-
-<sub>Bars: generated. Line: accepted after frame-by-frame review. / 棒: 生成数、線: コマ単位の目視で採用した数。</sub>
+| Period / 期間 | Type / 区分 | Industry / 業種業態 | Efficiency / 効率化 | Automation / 自動化 | ML | AI use / AI利用 |
+|---|---|---|:-:|:-:|:-:|:-:|
+| 2014-10〜2017-10 | 企業・研究 / Company or research | 学術研究 / Academic research | × | × | × | × |
+| 2019-10〜2023-06 | 企業 / Company | 受託開発(業務システム) / Contract development (business systems) | ○ | ○ | × | × |
+| 2023-07〜2023-09 | 企業 / Company | 金融(市場分析) / Finance (market analysis) | × | ○ | ○ | × |
+| 2023-10〜2024-06 | 企業 / Company | 教育(EdTech) / Education (EdTech) | × | × | × | ○ |
+| 2024-07〜2025-02 | 企業 / Company | メディア(動画) / Media (video) | ○ | × | ○ | × |
+| 2024-09〜2025-03 | 企業 / Company | AI 基盤ソフトウェア / AI infrastructure software | ○ | ○ | ○ | × |
+| 2025-04〜2025-12 | 企業 / Company | 契約・決済 / Contracts and payments | ○ | ○ | × | ○ |
+| 2025-11〜2025-12 | 企業 / Company | 学術研究 / Academic research | ○ | × | × | × |
+| 2026-01〜2026-05 | 企業 / Company | 人事・勤怠(HR SaaS) / HR and attendance (SaaS) | ○ | ○ | × | ○ |
+| 2026-06〜2026-09 | 企業 / Company | 物流 / Logistics | × | ○ | × | ○ |
+| — | 個人開発 / Personal | 開発・保守の基盤(AI エージェントの運用) / Dev and maintenance platform (AI agent operations) | ○ | ○ | × | ○ |
+| — | 個人開発 / Personal | 開発・保守の基盤(ローカル LLM と検索) / Dev and maintenance platform (local LLM and retrieval) | ○ | ○ | ○ | ○ |
+| — | 個人開発 / Personal | ゲーム / Games | ○ | ○ | × | ○ |
+| — | 個人開発 / Personal | 教育・生活の Web サービス / Web services for learning and daily life | ○ | ○ | × | ○ |
+| — | 個人開発 / Personal | 機械学習の運用の検証 / ML operations validation | ○ | ○ | ○ | ○ |
+| — | 個人開発 / Personal | 判断の検査(論理・因果) / Decision checking (logic and causality) | ○ | × | ○ | ○ |
+| — | 個人開発 / Personal | インフラ / Infrastructure | ○ | ○ | × | ○ |
+| — | 個人開発 / Personal | 教育・学習(物理シミュレータ) / Learning (physics simulators) | ○ | × | × | ○ |
 
 ## Skills / スキル
 
