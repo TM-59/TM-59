@@ -1,6 +1,6 @@
 # TM-59
 
-<img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-hero.png" alt="Connected architectural islands in teal and amber" width="1200">
+<img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-hero.png" alt="Generated still: an engineer seen from behind at a night lab bench with a small drone and teal monitors" width="1200">
 
 **Software · Infrastructure · AI** / 開発・基盤・AI
 
@@ -8,14 +8,14 @@
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-cloud.png" alt="Cloud infrastructure" width="96"><br><strong>Cloud infrastructure</strong><br><sub>インフラ開発</sub><br>Provision & reconcile / 構築・整合</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-operations.png" alt="Reliability & operations" width="96"><br><strong>Reliability & operations</strong><br><sub>運用保守</sub><br>Monitor & repair / 監視・修復</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-ai.png" alt="Generative AI engineering" width="96"><br><strong>Generative AI engineering</strong><br><sub>生成AI活用・開発</sub><br>Local retrieval / 検索・根拠照合</td>
+<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-cloud.png" alt="Generated still: a corridor of server racks with teal status lights in a dark data center" width="96"><br><strong>Cloud infrastructure</strong><br><sub>インフラ開発</sub><br>Provision & reconcile / 構築・整合</td>
+<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-operations.png" alt="Generated still: an operator silhouette facing a wall of monitoring displays" width="96"><br><strong>Reliability & operations</strong><br><sub>運用保守</sub><br>Monitor & repair / 監視・修復</td>
+<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-ai.png" alt="Generated still: a developer seen from behind watching a learning curve on a curved monitor" width="96"><br><strong>Generative AI engineering</strong><br><sub>生成AI活用・開発</sub><br>Local retrieval / 検索・根拠照合</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-ml.png" alt="Machine learning & MLOps" width="96"><br><strong>Machine learning & MLOps</strong><br><sub>機械学習・モデル運用</sub><br>Train & serve / 学習・推論</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-apps.png" alt="Application & API engineering" width="96"><br><strong>Application & API engineering</strong><br><sub>アプリケーション・API開発</sub><br>Web & APIs / Web・API</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-systems.png" alt="Systems & performance" width="96"><br><strong>Systems & performance</strong><br><sub>システム開発・性能改善</sub><br>Profile & improve / 計測・改善</td>
+<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-ml.png" alt="Generated still: layers of glowing nodes joined by teal light threads" width="96"><br><strong>Machine learning & MLOps</strong><br><sub>機械学習・モデル運用</sub><br>Train & serve / 学習・推論</td>
+<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-apps.png" alt="Generated still: hands typing at a keyboard beside a laptop and a phone with simple interface panels" width="96"><br><strong>Application & API engineering</strong><br><sub>アプリケーション・API開発</sub><br>Web & APIs / Web・API</td>
+<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-systems.png" alt="Generated still: a teal waveform sweeping across an oscilloscope grid" width="96"><br><strong>Systems & performance</strong><br><sub>システム開発・性能改善</sub><br>Profile & improve / 計測・改善</td>
 </tr>
 </table>
 
@@ -86,7 +86,7 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 <td width="50%" valign="top"><a href="https://soraniwa.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-sound.png" alt="Soraniwa" width="420"></a><br><strong><a href="https://soraniwa.cloud-tm.com/">Soraniwa</a></strong> · Ambient audio / 環境音ミキサー</td>
 </tr></table>
 
-<sub>Updated 2026-11-15 04:02 JST</sub>
+<sub>Updated 2026-12-15 22:14 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
