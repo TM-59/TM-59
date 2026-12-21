@@ -30,13 +30,13 @@
 Updated daily from owned repositories. / 所有リポジトリから毎日更新。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/languages-dark.svg?v=61c6ad623a">
-  <img src="profile-assets/languages-light.svg?v=4cad4ca354" alt="Languages by code size" width="495">
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/languages-dark.svg?v=4da32fa26c">
+  <img src="profile-assets/languages-light.svg?v=b3b87e8c28" alt="Languages by code size" width="495">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/contrib-3d-dark.svg?v=e777ac3c06">
-  <img src="profile-assets/contrib-3d-light.svg?v=6c3bb731d5" alt="3D contribution graph" width="840">
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/contrib-3d-dark.svg?v=ea09aaa4c6">
+  <img src="profile-assets/contrib-3d-light.svg?v=58485e8606" alt="3D contribution graph" width="840">
 </picture>
 
 ## Local document retrieval / ローカル文書検索
