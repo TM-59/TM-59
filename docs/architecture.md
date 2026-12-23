@@ -9,13 +9,17 @@ README.md                         profile page shown on github.com/TM-59
 docs/
   spec.md                         rules for writing and changing skills
   architecture.md                 this file
+  design.md                       palette, parts and motion of the README
+profile-assets/
+  languages-*.svg, contrib-3d-*.svg   daily images (languages, activity)
+  brand/*.svg                     hand-written header, divider, badges and icons
 skills/
   languages/<slug>/SKILL.md       one skill per programming language
   tech/<slug>/SKILL.md            one skill per framework, platform or tool
   certs/<slug>/SKILL.md           one skill per certification
 ```
 
-Only Markdown lives in the repository. Charts and demo animations used by the README are attached to a GitHub Release of this repository and referenced by URL, so the git history stays small and text-only.
+Besides Markdown, the repository holds only SVG images under `profile-assets/`: the daily language and activity images, and the hand-written design parts described in [design.md](design.md). Photos and demo animations used by the README are attached to a GitHub Release of this repository and referenced by URL, so the git history stays small.
 
 ## 2. Two owners of the README
 
@@ -58,6 +62,6 @@ That is why descriptions name concrete tasks and trigger words, and why bodies s
 | Risk | Guard |
 |---|---|
 | Private names, hosts, paths, identifiers or credentials in public text | Local scanner on every file, commit message and pull request description, run before commit and before merge |
-| Anything other than Markdown entering the repository | The generator refuses to publish when the tree contains files outside `README.md`, `docs/*.md` and `skills/<category>/<slug>/SKILL.md` |
+| Unexpected files entering the repository | The generator refuses to publish when the tree contains files outside `README.md`, `docs/*.md`, `skills/<category>/<slug>/SKILL.md` and the named SVG files under `profile-assets/` |
 | Generator overwriting hand-written content | The link section is kept by marker; the generator changes the README only through a pull request |
 | Stale facts (versions, fees, exam rules) | Skills link to the official source instead of copying changeable details |
