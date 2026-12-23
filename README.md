@@ -1,29 +1,48 @@
 # TM-59
 
-<img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-hero.png" alt="Generated still: an engineer seen from behind at a night lab bench with a small drone and teal monitors" width="1200">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/brand/hero-dark.svg?v=8ac7701cf9">
+  <img src="profile-assets/brand/hero-light.svg?v=df2a3b857c" alt="TM-59: software, infrastructure and AI. Four signal lanes: local retrieval, infrastructure, physics in C and games" width="1200">
+</picture>
 
-**Software · Infrastructure · AI** / 開発・基盤・AI
+<p>
+<a href="https://math.cloud-tm.com/"><img src="profile-assets/brand/badge-math.svg?v=5cf20d8880" alt="Math Practice" height="32" width="184"></a>
+<a href="https://soraniwa.cloud-tm.com/"><img src="profile-assets/brand/badge-soraniwa.svg?v=a0594388d2" alt="Soraniwa" height="32" width="144"></a>
+<a href="#physics-simulators-in-c--c言語の物理シミュレータ"><img src="profile-assets/brand/badge-physics.svg?v=85a02ac47a" alt="Physics in C" height="32" width="160"></a>
+<a href="skills"><img src="profile-assets/brand/badge-skills.svg?v=88559142b9" alt="Skills" height="32" width="112"></a>
+</p>
+
+<img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
+
+## Selected work / 主な取り組み
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="profile-assets/brand/icon-retrieval.svg?v=0f0d5b7dda" alt="" width="44" align="left"><strong>Local document retrieval</strong><br><sub>ローカル文書検索</sub><br clear="left"><br>sqlite-vec / pgvector × bge-m3 / Qwen3 Embedding, compared on the same documents and questions. Documents, embeddings and indexes stay on the PC.<br><sub>同じ文書・問いで DB とモデルを比較。文書・埋め込み・索引は PC 内。</sub></td>
+<td width="50%" valign="top"><img src="profile-assets/brand/icon-infra.svg?v=0d0200852b" alt="" width="44" align="left"><strong>Infrastructure</strong><br><sub>基盤</sub><br clear="left"><br>Terraform · Azure · Cloudflare: provisioning, state import and drift reconciliation.<br><sub>構築、既存資源の取り込み、宣言と実環境の整合。</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="profile-assets/brand/icon-physics.svg?v=73c079d8b5" alt="" width="44" align="left"><strong>Physics simulators in C</strong><br><sub>C言語の物理シミュレータ</sub><br clear="left"><br>Each model is checked against theory. Tune a barrier for a wave packet; tunnelling matches theory within 0.3%. Ride a 1 g rocket to 4.2 ly: 3.53 yr on board, 5.82 yr on Earth.<br><sub>理論と照合。障壁を操作。トンネル透過率が理論と 0.3% 以内。1 g で 4.2 光年。船内 3.53 年、地球 5.82 年。</sub></td>
+<td width="50%" valign="top"><img src="profile-assets/brand/icon-games.svg?v=92f1399f7f" alt="" width="44" align="left"><strong>Games</strong><br><sub>ゲーム</sub><br clear="left"><br>Canvas 2D in TypeScript, C++ with raylib compiled to WebAssembly, and Unity; seeded randomness and automated tests.<br><sub>Canvas 2D・raylib(WebAssembly)・Unity。seed 付きの乱数と自動の試験。</sub></td>
+</tr>
+</table>
 
 ## Engineering / 開発領域
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-cloud.png" alt="Generated still: a corridor of server racks with teal status lights in a dark data center" width="96"><br><strong>Cloud infrastructure</strong><br><sub>インフラ開発</sub><br>Provision & reconcile / 構築・整合</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-operations.png" alt="Generated still: an operator silhouette facing a wall of monitoring displays" width="96"><br><strong>Reliability & operations</strong><br><sub>運用保守</sub><br>Monitor & repair / 監視・修復</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-ai.png" alt="Generated still: a developer seen from behind watching a learning curve on a curved monitor" width="96"><br><strong>Generative AI engineering</strong><br><sub>生成AI活用・開発</sub><br>Local retrieval / 検索・根拠照合</td>
+<td width="33%" valign="top"><strong>Cloud infrastructure</strong><br><sub>インフラ開発</sub><br><code>Terraform / Azure / Cloudflare</code></td>
+<td width="33%" valign="top"><strong>Reliability & operations</strong><br><sub>運用保守</sub><br><code>Linux / Python / GitHub Actions</code></td>
+<td width="33%" valign="top"><strong>Generative AI engineering</strong><br><sub>生成AI活用・開発</sub><br><code>Claude Code / Codex / Ollama / RAG</code></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-ml.png" alt="Generated still: layers of glowing nodes joined by teal light threads" width="96"><br><strong>Machine learning & MLOps</strong><br><sub>機械学習・モデル運用</sub><br>Train & serve / 学習・推論</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-apps.png" alt="Generated still: hands typing at a keyboard beside a laptop and a phone with simple interface panels" width="96"><br><strong>Application & API engineering</strong><br><sub>アプリケーション・API開発</sub><br>Web & APIs / Web・API</td>
-<td width="33%" align="center" valign="top"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-systems.png" alt="Generated still: a teal waveform sweeping across an oscilloscope grid" width="96"><br><strong>Systems & performance</strong><br><sub>システム開発・性能改善</sub><br>Profile & improve / 計測・改善</td>
+<td width="33%" valign="top"><strong>Machine learning & MLOps</strong><br><sub>機械学習・モデル運用</sub><br><code>PyTorch / scikit-learn / MLflow / Databricks</code></td>
+<td width="33%" valign="top"><strong>Application & API engineering</strong><br><sub>アプリケーション・API開発</sub><br><code>TypeScript / React / Python / SQL</code></td>
+<td width="33%" valign="top"><strong>Systems & performance</strong><br><sub>システム開発・性能改善</sub><br><code>C++ / C# / WebAssembly / Unity</code></td>
 </tr>
 </table>
 
-## Selected engineering work / 主な取り組み
-
-- **Infrastructure:** Terraform · Azure · Cloudflare / 基盤の構築・整合
-- **AI & ML:** local RAG · MLflow · Databricks Free Edition / 検索・モデル運用
-- **Performance:** profiling & regression checks / 描画・読み込み改善
+<img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
 
 ## Languages & activity / 言語と活動
 
@@ -39,9 +58,14 @@ Updated daily from owned repositories. / 所有リポジトリから毎日更新
   <img src="profile-assets/contrib-3d-light.svg?v=bcbe2e634f" alt="3D contribution graph" width="840">
 </picture>
 
+<img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
+
 ## Local document retrieval / ローカル文書検索
 
 Start with scoped evidence, then check the current source. / 範囲を絞って根拠を探し、現在の原文と照合。
+
+<details>
+<summary>How a question is answered / 問いに答えるまで</summary>
 
 ```mermaid
 flowchart LR
@@ -56,11 +80,15 @@ flowchart LR
 - **Operation:** hash-based incremental updates, a daily timer and source freshness checks. / 差分更新・日次実行・原文の更新確認。
 - **Privacy:** documents, embeddings and indexes stay on the PC. / 文書・埋め込み・索引はPC内で保持。
 
+</details>
+
 ## Projects in progress / 進行中のプロジェクト
 
 - Web & APIs / Web・API
 - Local AI & OCR / 検索・文字認識
 - Training → registry → inference / 学習から推論
+
+<img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
 
 ## Physics simulators in C / C言語の物理シミュレータ
 
@@ -86,7 +114,7 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 <td width="50%" valign="top"><a href="https://soraniwa.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-sound.png" alt="Soraniwa" width="420"></a><br><strong><a href="https://soraniwa.cloud-tm.com/">Soraniwa</a></strong> · Ambient audio / 環境音ミキサー</td>
 </tr></table>
 
-<sub>Updated 2026-12-15 22:14 JST</sub>
+<sub>Updated 2026-12-24 03:04 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
