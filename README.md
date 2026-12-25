@@ -114,7 +114,7 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 <td width="50%" valign="top"><a href="https://soraniwa.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-sound.png" alt="Soraniwa" width="420"></a><br><strong><a href="https://soraniwa.cloud-tm.com/">Soraniwa</a></strong> · Ambient audio / 環境音ミキサー</td>
 </tr></table>
 
-<sub>Updated 2026-12-24 03:16 JST</sub>
+<sub>Updated 2026-12-25 09:03 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
