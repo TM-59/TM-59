@@ -18,40 +18,26 @@
   <source media="(prefers-color-scheme: dark)" srcset="profile-assets/brand/scene-index-dark.svg?v=20d82d7a64">
   <img src="profile-assets/brand/scene-index-light.svg?v=004ce3fbb4" alt="Isometric towers of a local index; one lit tower sends a beam to a document card" width="260">
 </picture>
-<br><sub>Local retrieval / 文書検索</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-assets/brand/scene-orbit-dark.svg?v=f3c56ae3dd">
   <img src="profile-assets/brand/scene-orbit-light.svg?v=5f7ab9715d" alt="A shaded planet over a perspective grid with a moon passing behind and in front" width="260">
 </picture>
-<br><sub>Physics in C / C の物理</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-assets/brand/scene-island-dark.svg?v=2f92649b3b">
   <img src="profile-assets/brand/scene-island-light.svg?v=0d6c4977e1" alt="An isometric voxel island with water, a tree, a flag and a hopping character" width="260">
 </picture>
-<br><sub>Games / ゲーム</sub>
 </td>
 </tr></table>
 
 <img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
 
-## Selected work / 主な取り組み
-
-<table>
-<tr>
-<td width="50%" valign="top"><img src="profile-assets/brand/icon-retrieval.svg?v=0f0d5b7dda" alt="" width="40"><br><strong>Local document retrieval</strong><br><sub>ローカル文書検索</sub><br><br>sqlite-vec / pgvector × bge-m3 / Qwen3 Embedding, compared on the same documents and questions. Documents, embeddings and indexes stay on the PC.<br><sub>同じ文書・問いで DB とモデルを比較。文書・埋め込み・索引は PC 内。</sub></td>
-<td width="50%" valign="top"><img src="profile-assets/brand/icon-infra.svg?v=0d0200852b" alt="" width="40"><br><strong>Infrastructure</strong><br><sub>基盤</sub><br><br>Terraform · Azure · Cloudflare: provisioning, state import and drift reconciliation.<br><sub>構築、既存資源の取り込み、宣言と実環境の整合。</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="profile-assets/brand/icon-physics.svg?v=73c079d8b5" alt="" width="40"><br><strong>Physics simulators in C</strong><br><sub>C言語の物理シミュレータ</sub><br><br>Each model is checked against theory. Tune a barrier for a wave packet; tunnelling matches theory within 0.3%. Ride a 1 g rocket to 4.2 ly: 3.53 yr on board, 5.82 yr on Earth.<br><sub>理論と照合。障壁を操作。トンネル透過率が理論と 0.3% 以内。1 g で 4.2 光年。船内 3.53 年、地球 5.82 年。</sub></td>
-<td width="50%" valign="top"><img src="profile-assets/brand/icon-games.svg?v=92f1399f7f" alt="" width="40"><br><strong>Games</strong><br><sub>ゲーム</sub><br><br>Canvas 2D in TypeScript, C++ with raylib compiled to WebAssembly, and Unity; seeded randomness and automated tests.<br><sub>Canvas 2D・raylib(WebAssembly)・Unity。seed 付きの乱数と自動の試験。</sub></td>
-</tr>
-</table>
-
 ## Engineering / 開発領域
+
+Six areas of work and the tools each runs on. / 6 つの領域と、それを動かす道具。
 
 <table>
 <tr>
@@ -88,6 +74,10 @@ Updated daily from owned repositories. / 所有リポジトリから毎日更新
 
 Start with scoped evidence, then check the current source. / 範囲を絞って根拠を探し、現在の原文と照合。
 
+- **Evaluation:** sqlite-vec / pgvector and bge-m3 / Qwen3 Embedding, compared with the same documents and questions. / 同じ文書・問いでDBとモデルを比較。
+- **Operation:** hash-based incremental updates, a daily timer and source freshness checks. / 差分更新・日次実行・原文の更新確認。
+- **Privacy:** documents, embeddings and indexes stay on the PC. / 文書・埋め込み・索引はPC内で保持。
+
 <details>
 <summary>How a question is answered / 問いに答えるまで</summary>
 
@@ -100,13 +90,11 @@ flowchart LR
   D --> E["Verify current source / 現在の原文を確認"]
 ```
 
-- **Evaluation:** sqlite-vec / pgvector and bge-m3 / Qwen3 Embedding, compared with the same documents and questions. / 同じ文書・問いでDBとモデルを比較。
-- **Operation:** hash-based incremental updates, a daily timer and source freshness checks. / 差分更新・日次実行・原文の更新確認。
-- **Privacy:** documents, embeddings and indexes stay on the PC. / 文書・埋め込み・索引はPC内で保持。
-
 </details>
 
 ## Projects in progress / 進行中のプロジェクト
+
+Not finished yet, so not claimed above. / 未完のため、上では成果に数えない。
 
 - Web & APIs / Web・API
 - Local AI & OCR / 検索・文字認識
@@ -120,25 +108,27 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/TM-59/current-swimmer"><img alt="Fluid dynamics" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-current-swimmer.gif" width="280"></a><br><a href="https://github.com/TM-59/current-swimmer">current-swimmer</a><br><sub>Fluid dynamics / 流体力学</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/TM-59/lift-pilot"><img alt="Flight dynamics" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-lift-pilot.gif" width="280"></a><br><a href="https://github.com/TM-59/lift-pilot">lift-pilot</a><br><sub>Flight dynamics / 飛行力学</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/TM-59/gravity-well"><img alt="Gravity and orbits" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-gravity-well.gif" width="280"></a><br><a href="https://github.com/TM-59/gravity-well">gravity-well</a><br><sub>Gravity and orbits / 重力・軌道</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/TM-59/current-swimmer"><img alt="Fluid dynamics / 流体力学" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-current-swimmer.gif" width="280"></a><br><a href="https://github.com/TM-59/current-swimmer">current-swimmer</a><br><sub>Steer a swimmer through a Stable Fluids flow and watch its wake.<br>水中の生物を操作し、後流を観察。</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/TM-59/lift-pilot"><img alt="Flight dynamics / 飛行力学" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-lift-pilot.gif" width="280"></a><br><a href="https://github.com/TM-59/lift-pilot">lift-pilot</a><br><sub>Fly a glider with stall; the phugoid period matches Lanchester's formula.<br>滑空機を操縦。フゴイド周期が理論式と一致。</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/TM-59/gravity-well"><img alt="Gravity and orbits / 重力・軌道" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-gravity-well.gif" width="280"></a><br><a href="https://github.com/TM-59/gravity-well">gravity-well</a><br><sub>Pilot a spacecraft; the Hohmann transfer reproduces the textbook delta-v.<br>探査機を操作。ホーマン遷移が理論値どおり。</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/TM-59/relativity-rider"><img alt="Special relativity" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-relativity-rider.gif" width="280"></a><br><a href="https://github.com/TM-59/relativity-rider">relativity-rider</a><br><sub>Special relativity / 特殊相対論</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/TM-59/quantum-wave-hopper"><img alt="Quantum mechanics" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-quantum-wave-hopper.gif" width="280"></a><br><a href="https://github.com/TM-59/quantum-wave-hopper">quantum-wave-hopper</a><br><sub>Quantum mechanics / 量子力学</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/TM-59/field-ripple"><img alt="Field theory" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-field-ripple.gif" width="280"></a><br><a href="https://github.com/TM-59/field-ripple">field-ripple</a><br><sub>Field theory / 場の理論</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/TM-59/relativity-rider"><img alt="Special relativity / 特殊相対論" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-relativity-rider.gif" width="280"></a><br><a href="https://github.com/TM-59/relativity-rider">relativity-rider</a><br><sub>Ride a 1 g rocket to 4.2 ly: 3.53 yr on board, 5.82 yr on Earth.<br>1 g で 4.2 光年。船内 3.53 年、地球 5.82 年。</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/TM-59/quantum-wave-hopper"><img alt="Quantum mechanics / 量子力学" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-quantum-wave-hopper.gif" width="280"></a><br><a href="https://github.com/TM-59/quantum-wave-hopper">quantum-wave-hopper</a><br><sub>Tune a barrier for a wave packet; tunnelling matches theory within 0.3%.<br>障壁を操作。トンネル透過率が理論と 0.3% 以内。</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/TM-59/field-ripple"><img alt="Field theory / 場の理論" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-field-ripple.gif" width="280"></a><br><a href="https://github.com/TM-59/field-ripple">field-ripple</a><br><sub>Push a sine-Gordon kink; it contracts like a relativistic particle.<br>場のキンクを押す。ローレンツ収縮を確認。</sub></td>
 </tr>
 </table>
 
 ## Live products / 公開中のサービス
+
+Two public services you can open now. / いま開ける 2 つのサービス。
 
 <table><tr>
 <td width="50%" valign="top"><a href="https://math.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-math.png" alt="Math Practice" width="420"></a><br><strong><a href="https://math.cloud-tm.com/">Math Practice</a></strong> · Guided practice / 問題演習</td>
 <td width="50%" valign="top"><a href="https://soraniwa.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-sound.png" alt="Soraniwa" width="420"></a><br><strong><a href="https://soraniwa.cloud-tm.com/">Soraniwa</a></strong> · Ambient audio / 環境音ミキサー</td>
 </tr></table>
 
-<sub>Updated 2026-12-26 10:19 JST</sub>
+<sub>Updated 2026-12-26 12:09 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
