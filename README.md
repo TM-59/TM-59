@@ -37,8 +37,6 @@
 
 ## Engineering / 開発領域
 
-Six areas of work and the tools each runs on. / 6 つの領域と、それを動かす道具。
-
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/area-cloud-infrastructure-dark.svg?v=13f7bb470e"><img src="profile-assets/cards/area-cloud-infrastructure-light.svg?v=ea19db5cdf" alt="Cloud infrastructure / インフラ開発: Terraform · Azure · Cloudflare" width="272"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/area-reliability-operations-dark.svg?v=77ad11f97b"><img src="profile-assets/cards/area-reliability-operations-light.svg?v=5d476fce94" alt="Reliability & operations / 運用保守: Linux · Python · GitHub Actions" width="272"></picture>
@@ -51,8 +49,6 @@ Six areas of work and the tools each runs on. / 6 つの領域と、それを動
 <img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
 
 ## Languages & activity / 言語と活動
-
-Updated daily from owned repositories. / 所有リポジトリから毎日更新。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-assets/languages-dark.svg?v=4a9b73ae7a">
@@ -67,8 +63,6 @@ Updated daily from owned repositories. / 所有リポジトリから毎日更新
 <img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
 
 ## Local document retrieval / ローカル文書検索
-
-Start with scoped evidence, then check the current source. / 範囲を絞って根拠を探し、現在の原文と照合。
 
 - **Evaluation:** sqlite-vec / pgvector and bge-m3 / Qwen3 Embedding, compared with the same documents and questions. / 同じ文書・問いでDBとモデルを比較。
 - **Operation:** hash-based incremental updates, a daily timer and source freshness checks. / 差分更新・日次実行・原文の更新確認。
@@ -90,8 +84,6 @@ flowchart LR
 
 ## Projects in progress / 進行中のプロジェクト
 
-Not finished yet, so not claimed above. / 未完のため、上では成果に数えない。
-
 - Web & APIs / Web・API
 - Local AI & OCR / 検索・文字認識
 - Training → registry → inference / 学習から推論
@@ -99,8 +91,6 @@ Not finished yet, so not claimed above. / 未完のため、上では成果に�
 <img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
 
 ## Physics simulators in C / C言語の物理シミュレータ
-
-Interactive models, tested against theory. / 操作して観察、理論と照合。
 
 <table>
 <tr>
@@ -126,8 +116,6 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 </table>
 
 ## Science, math & engineering in C / C言語の科学・数学・工学
-
-One model per repository, checked against theory by its tests. / 各 repo の模型を試験で理論と照合。
 
 ### Science / 科学
 
@@ -164,8 +152,6 @@ One model per repository, checked against theory by its tests. / 各 repo の模
 
 ## Live products / 公開中のサービス
 
-Two public services you can open now. / いま開ける 2 つのサービス。
-
 <table><tr>
 <td width="50%" valign="top"><a href="https://math.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-math.png" alt="Math Practice" width="420"></a></td>
 <td width="50%" valign="top"><a href="https://soraniwa.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-sound.png" alt="Soraniwa" width="420"></a></td>
@@ -176,7 +162,7 @@ Two public services you can open now. / いま開ける 2 つのサービス。
 <a href="https://soraniwa.cloud-tm.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/service-sound-dark.svg?v=9bd1bc6c2d"><img src="profile-assets/cards/service-sound-light.svg?v=3fcc986ab0" alt="Soraniwa / 環境音ミキサー: Ambient audio for focused work / 集中のための環境音ワークスペース" width="408"></picture></a>
 </p>
 
-<sub>Updated 2026-12-26 18:59 JST</sub>
+<sub>Updated 2026-12-26 20:05 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
