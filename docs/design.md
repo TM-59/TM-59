@@ -72,9 +72,10 @@ The README used to show the areas of work and the models as plain text tables. T
 |---|---|---|---|
 | Area of work | 272 | title, Japanese title, the tools as outlined chips | none |
 | Model | 408 | repository name, field, one sentence with the value measured against theory | the repository |
-| Caption | 280 / 420 | name, label and one sentence under a simulator clip or a product screenshot | the repository or the service |
+| Caption | 250 / 408 | name, label and one sentence for a simulator clip or a product screenshot | the repository or the service |
 
 - **One card, one image.** A link inside an SVG shown by `<img>` cannot be clicked, so each card is its own image wrapped in a link. The cards are inline images of a fixed width: three areas or two models fit a row on a desktop, and they fall into one column on a phone without shrinking the text.
+- **Clips and screenshots.** An SVG shown by `<img>` cannot load another image, so the simulator clips and the product screenshots stay ordinary images. The clips sit in a three-column table whose caption cards form their own row, so the captions line up although the clips differ in height; clip and card are 250 px wide so that three columns fit the 846 px page. The product captions flow outside the screenshot table, because an image inside a table cell shrinks with the cell on a phone.
 - **Shape.** A rounded card in GitHub's subtle background with a one-pixel border, a bar in the accent colour on the left that fades downward, a faint glow of the same colour in the top right corner, and a small line icon on a tinted square.
 - **Colour.** Science is amber, mathematics blue, engineering teal. The six areas use the four lane colours plus two more that appear only on cards: violet (`#6d28d9` light, `#a78bfa` dark) and green (`#15803d`, `#4ade80`).
 - **Numbers.** In the measured sentence the numbers are set in semibold and the accent colour, so the evidence is what the eye lands on. The sentences and the numbers come from the same data as before; nothing is shown as a bare count.
