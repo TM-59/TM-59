@@ -54,7 +54,7 @@ Descriptions are written in English. Japanese exam names are added in parenthese
 ## 6. Change process
 
 - One Markdown file per commit and per pull request, so each change can be reviewed on its own.
-- The README link section at the bottom of the profile is updated in separate README-only pull requests.
+- The README section at the bottom of the profile (experience and skills, between the markers) is generated: the generator draws it as cards and chips from its own list of experience rows and skill titles. A new skill is added to that list, and the generator stops if the list and the `skills/` tree disagree.
 - Before each commit and again before each merge, the text, the commit message and the pull request description are checked for private information with a local scanner and by reading the diff.
 
 ## 7. Using these skills

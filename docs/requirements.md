@@ -22,7 +22,7 @@ Every `SKILL.md` stays at 500 lines or fewer (spec section 2, rule 7).
 
 ## REQ-readme-skills-markers
 
-`README.md` has exactly one `<!-- skills:start -->` marker followed by exactly one `<!-- skills:end -->` marker, so the link section can be updated on its own (spec section 6).
+`README.md` has exactly one `<!-- skills:start -->` marker followed by exactly one `<!-- skills:end -->` marker, so the generated experience and skills section can be found and replaced as one block (spec section 6).
 
 ## REQ-relative-links
 
