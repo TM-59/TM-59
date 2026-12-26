@@ -162,7 +162,7 @@ flowchart LR
 <a href="https://soraniwa.cloud-tm.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/service-sound-dark.svg?v=9bd1bc6c2d"><img src="profile-assets/cards/service-sound-light.svg?v=3fcc986ab0" alt="Soraniwa / 環境音ミキサー: Ambient audio for focused work / 集中のための環境音ワークスペース" width="408"></picture></a>
 </p>
 
-<sub>Updated 2026-12-26 20:05 JST</sub>
+<sub>Updated 2026-12-26 20:18 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
