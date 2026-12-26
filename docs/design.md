@@ -44,6 +44,7 @@ Badges, icons and the divider are a single file each: they use the deeper accent
 | `profile-assets/brand/divider.svg` | divider between groups of sections |
 | `profile-assets/brand/badge-*.svg` | link badges under the header |
 | `profile-assets/brand/icon-*.svg` | icons on the selected work cards |
+| `profile-assets/brand/scene-index-*.svg`, `scene-orbit-*.svg`, `scene-island-*.svg` | three pseudo-3D scenes under the header, light and dark |
 
 All of them are hand-written, fixed SVG files: system fonts only, no external references, no scripts.
 They are served from this repository by relative path, and the README adds `?v=` with the first 10 hex digits of the file's SHA-256 so that a changed image gets a new URL and the image cache cannot show the old one.
@@ -59,7 +60,22 @@ They are served from this repository by relative path, and the README adds `?v=`
 
 <sub>動きは CSS だけで、動きを減らす設定で止まる。全部の SVG に title/desc。スマホ幅では見出しの小さい日本語を隠す。数字は理論との照合の実測だけ。</sub>
 
-## 5. How the theme was chosen
+## 5. Pseudo-3D scenes
+
+Three scenes add depth under the flat header. Each one belongs to one lane and uses that lane's accent:
+
+| Scene | Lane | How depth is drawn |
+|---|---|---|
+| Index | Local retrieval | isometric towers with a light top, a mid left face and a dark right face, soft blurred shadows on a grid floor, and one lit tower whose beam rises to a floating document card |
+| Orbit | Physics in C | a sphere shaded by an off-centre radial gradient with a rim light and a highlight, a perspective grid that converges toward a horizon, and a moon whose orbit is split by clip paths so it passes behind the planet and then in front of it |
+| Island | Games | isometric voxels painted back to front, grass on the top layer and earth below, water with shimmering ripples, a tree, a flag and a small hopping character |
+
+The light and dark files are switched by `<picture>` like the header. Motion is CSS only (the beam, the moon, the ripples, the flag and the hop) and stops under `prefers-reduced-motion: reduce`; the still frame keeps the moon and the beam in view.
+The scenes were captured in light and dark, with and without reduced motion, before they were added.
+
+<sub>見出しの下に、3 つの仕事の色で奥行きのある絵を 3 枚置く。面の明暗・ぼかした影・遠近の格子・切り抜きで奥と手前を分けた軌道で立体に見せる。動きは CSS だけで、動きを減らす設定で止まる。</sub>
+
+## 6. How the theme was chosen
 
 Three headers were drawn and captured in light and dark at a desktop width (790 px content) and a phone width (358 px content):
 
