@@ -1,46 +1,46 @@
 ---
 name: jp-labor-social-security-attorney
-description: Use when preparing for Japan's Labor and Social Security Attorney examination (社会保険労務士試験 / 社労士) — eligibility requirements, the fill-in-the-blank (選択式) and multiple-choice (択一式) parts with per-subject minimum scores, labour law, workers' compensation, employment insurance, health insurance and pensions, keeping up with yearly amendments and official figures. Also use when writing or verifying practice questions grounded in these statutes.
+description: Use when preparing for Japan's Labor and Social Security Attorney examination — eligibility requirements, the fill-in-the-blank and multiple-choice parts with per-subject minimum scores, labour law, workers' compensation, employment insurance, health insurance and pensions, keeping up with yearly amendments and official figures. Also use when writing or verifying practice questions grounded in these statutes.
 ---
 
-# 社会保険労務士試験(社労士)
+# Labor and Social Security Attorney examination
 
-結論: **科目ごとの最低点(足切り)が最大の壁**。全科目を一定水準にそろえる網羅型の学習と、毎年の法改正・公表数値の更新が欠かせない。
+Bottom line: **the per-subject minimum mark (cut-off) is the biggest wall**. Comprehensive study that brings every subject to a certain level, and updating for each year's amendments and published figures, are essential.
 
-## 試験の構造(社会保険労務士試験オフィシャルサイトで確認)
+## Exam structure (check on the official site of the examination)
 
-- **受験資格がある**(学歴・実務経験・他の国家試験合格のいずれか)。最初に自分が満たすかを確認する。
-- 年 1 回。午前が**選択式**(文中の空欄に語句を選ぶ。8 科目)、午後が**択一式**(5 肢択一。7 科目、70 問)。
-- 合格基準は、選択式・択一式それぞれの**総得点**と**科目ごとの基準点**をすべて満たすこと。基準点は年度ごとに補正されることがある。
-- 科目: 労働基準法・労働安全衛生法、労働者災害補償保険法、雇用保険法(労働保険徴収法を含む)、労務管理その他の労働に関する一般常識、社会保険に関する一般常識、健康保険法、厚生年金保険法、国民年金法。
-- 法令は試験年度の基準日時点で施行されているもの。
+- **There are eligibility requirements** (education, practical experience, or passing another national exam). First check whether you meet them.
+- Once a year. The morning is the **fill-in-the-blank** part (choose words for blanks in a text; 8 subjects), the afternoon the **multiple-choice** part (5 options; 7 subjects, 70 questions).
+- To pass you must meet the **total mark** of both parts and **the pass mark of every subject**. The pass marks may be adjusted each year.
+- Subjects: the Labor Standards Act and the Industrial Safety and Health Act; the Industrial Accident Compensation Insurance Act; the Employment Insurance Act (including the Act on the Collection of Labor Insurance Premiums); general knowledge of labour management and other labour matters; general knowledge of social insurance; the Health Insurance Act; the Employees' Pension Insurance Act; the National Pension Act.
+- The laws are those in force at the reference date of the exam year.
 
-一次情報: 社会保険労務士試験オフィシャルサイト https://www.sharosi-siken.or.jp/ 、条文は e-Gov 法令検索 https://laws.e-gov.go.jp/ 、制度の数値・改正は厚生労働省 https://www.mhlw.go.jp/ 。
+Primary sources: the official site of the examination https://www.sharosi-siken.or.jp/ ; statutes on the e-Gov law search https://laws.e-gov.go.jp/ ; figures and amendments of the systems from the Ministry of Health, Labour and Welfare https://www.mhlw.go.jp/ .
 
-## 学び方
+## How to study
 
-1. 労働科目(労基・安衛・労災・雇用・徴収)と社会保険科目(健保・国年・厚年)を分け、それぞれ**制度の骨格**(被保険者・保険給付・費用負担・不服申立て)を共通の表で比較する。
-2. 年金は国民年金と厚生年金の関係(1 階と 2 階)、老齢・障害・遺族の給付要件を図にする。
-3. 数字(期間・率・日数・金額の基準)は表で覚え、**その年の改定値**に更新する。
-4. 選択式は条文の文言そのものが空欄になるため、主要条文の目的条・定義条を読み込む。
-5. 一般常識は白書・統計・労働経済の公表資料から出るので、最新版の要点を押さえる。
+1. Split the labour subjects (labour standards, safety and health, workers' compensation, employment, premium collection) from the social insurance subjects (health insurance, national pension, employees' pension), and compare **the skeleton of each system** (insured persons, benefits, cost sharing, appeals) in a common table.
+2. For pensions, draw the relationship between the national pension and the employees' pension (the first and second tiers) and the requirements for old-age, disability and survivors' benefits.
+3. Memorise the numbers (periods, rates, days, amount thresholds) as tables and update them to **that year's revised values**.
+4. In the fill-in-the-blank part, the wording of the statutes itself becomes the blanks, so read the purpose and definition articles of the main statutes closely.
+5. General knowledge comes from white papers, statistics and published labour economics material, so grasp the main points of the latest editions.
 
-## 問題を自作するとき
+## When writing your own questions
 
-- 根拠を e-Gov の**現行**条文と、試験の基準日時点の条文で照合する。
-- 数値は厚生労働省の公表資料(その年度版)で確認し、年度を明記する。
-- 古い教材の数値をそのまま使わない。
+- Check the basis against the **current** statutes on e-Gov and against the statutes as of the exam's reference date.
+- Confirm the numbers in the Ministry of Health, Labour and Welfare's published material (that year's edition) and state the year.
+- Do not reuse the numbers of old materials as they are.
 
-## 落とし穴
+## Pitfalls
 
-- 1 科目の足切りで不合格になる(特に選択式の一般常識)。苦手科目を作らない。
-- 健康保険と厚生年金、国民年金と厚生年金で似た用語の要件が微妙に違う(被保険者期間、待期、支給開始)。
-- 労災の「業務災害」と「通勤災害」、雇用保険の基本手当の所定給付日数(離職理由・年齢・被保険者期間で変わる)。
-- 改正の施行日と試験の基準日の前後関係を確認しない。
-- 「ただし書」の例外を落とす。
+- Failing because of the cut-off in one subject (especially general knowledge in the fill-in-the-blank part). Do not leave a weak subject.
+- Similar terms have subtly different requirements between health insurance and employees' pension, and between the national and employees' pensions (insured periods, waiting periods, start of payments).
+- "Work-related accidents" versus "commuting accidents" in workers' compensation, and the prescribed number of benefit days of the basic allowance in employment insurance (which depends on the reason for leaving, age and insured period).
+- Not checking whether an amendment takes effect before or after the exam's reference date.
+- Missing the exceptions in provisos.
 
-## 自己検証
+## Self-check
 
-- 過去問 1 年分を本番時間で解き、総得点と**全科目の基準点**を満たすか。
-- 各制度の比較表を白紙で再現できるか。
-- その年の改正点を一覧で言えるか。
+- Can you solve one year of past papers in real exam time and meet the total mark and **the pass mark of every subject**?
+- Can you reproduce the comparison table of the systems on a blank sheet?
+- Can you list that year's amendments?
