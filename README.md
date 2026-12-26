@@ -113,11 +113,48 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 <td width="33%" valign="top"><a href="https://github.com/TM-59/gravity-well"><img alt="Gravity and orbits / 重力・軌道" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-gravity-well.gif" width="280"></a><br><a href="https://github.com/TM-59/gravity-well">gravity-well</a><br><sub>Pilot a spacecraft; the Hohmann transfer reproduces the textbook delta-v.<br>探査機を操作。ホーマン遷移が理論値どおり。</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/TM-59/relativity-rider"><img alt="Special relativity / 特殊相対論" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-relativity-rider.gif" width="280"></a><br><a href="https://github.com/TM-59/relativity-rider">relativity-rider</a><br><sub>Ride a 1 g rocket to 4.2 ly: 3.53 yr on board, 5.82 yr on Earth.<br>1 g で 4.2 光年。船内 3.53 年、地球 5.82 年。</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/TM-59/time-rider"><img alt="Special relativity / 特殊相対論" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-time-rider.gif" width="280"></a><br><a href="https://github.com/TM-59/time-rider">time-rider</a><br><sub>Ride a 1 g rocket to 4.2 ly: 3.53 yr on board, 5.82 yr on Earth.<br>1 g で 4.2 光年。船内 3.53 年、地球 5.82 年。</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/TM-59/quantum-wave-hopper"><img alt="Quantum mechanics / 量子力学" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-quantum-wave-hopper.gif" width="280"></a><br><a href="https://github.com/TM-59/quantum-wave-hopper">quantum-wave-hopper</a><br><sub>Tune a barrier for a wave packet; tunnelling matches theory within 0.3%.<br>障壁を操作。トンネル透過率が理論と 0.3% 以内。</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/TM-59/field-ripple"><img alt="Field theory / 場の理論" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-field-ripple.gif" width="280"></a><br><a href="https://github.com/TM-59/field-ripple">field-ripple</a><br><sub>Push a sine-Gordon kink; it contracts like a relativistic particle.<br>場のキンクを押す。ローレンツ収縮を確認。</sub></td>
 </tr>
 </table>
+
+## Science, math & engineering in C / C言語の科学・数学・工学
+
+One model per repository, checked against theory by its tests. / 各 repo の模型を試験で理論と照合。
+
+### Science / 科学
+
+| Repository | Field / 分野 | Measured vs theory / 実測と理論 |
+|---|---|---|
+| [entropy-lattice](https://github.com/TM-59/entropy-lattice) | Thermodynamics & statistical mechanics<br><sub>熱力学・統計力学</sub> | Ising lattice: Binder-cumulant crossing at T = 2.2593 vs the exact T_c = 2.2692 (0.44 %).<br><sub>イジング模型。Binder キュムラントの交点 T = 2.2593、厳密な T_c = 2.2692(差 0.44 %)。</sub> |
+| [wave-bench](https://github.com/TM-59/wave-bench) | Waves & optics<br><sub>波動・光学</sub> | Fermat's least optical path reproduces Snell's law to 5.6 × 10⁻⁸.<br><sub>最小光路(フェルマーの原理)がスネルの法則と 5.6 × 10⁻⁸ 以内で一致。</sub> |
+| [reaction-flask](https://github.com/TM-59/reaction-flask) | Chemical kinetics<br><sub>化学・反応速度論</sub> | First-order half-life 2.3104906019 s from every start, equal to ln 2 / k within 6.7 × 10⁻¹³.<br><sub>一次反応の半減期 2.3104906019 s が初濃度によらず ln 2 / k と一致。</sub> |
+| [living-pattern](https://github.com/TM-59/living-pattern) | Population biology<br><sub>生物学・個体群動態</sub> | Lotka–Volterra period 7.695299783 vs 2π/√(αγ) = 7.695298981 at small amplitude.<br><sub>捕食・被食の小振動の周期 7.695299783、理論 7.695298981。</sub> |
+
+### Mathematics / 数学
+
+| Repository | Field / 分野 | Measured vs theory / 実測と理論 |
+|---|---|---|
+| [phase-portrait](https://github.com/TM-59/phase-portrait) | Analysis & Fourier series<br><sub>解析学・フーリエ級数</sub> | Gibbs overshoot 0.089489914 of the jump at n = 1000 vs Si(π)/π − 1/2 = 0.089489872.<br><sub>ギブズ現象の行き過ぎ 0.089489914、理論 0.089489872(n = 1000)。</sub> |
+| [matrix-bench](https://github.com/TM-59/matrix-bench) | Linear algebra & numerics<br><sub>線形代数・数値解析</sub> | Power iteration: the Rayleigh-quotient error shrinks by 0.489450 per step vs r² = 0.49.<br><sub>べき乗法のレイリー商の誤差の縮小率 0.489450、理論 r² = 0.49。</sub> |
+| [random-walk](https://github.com/TM-59/random-walk) | Probability<br><sub>確率論</sub> | Law of large numbers: log RMS deviation against log n has slope −0.5023, −0.4990, −0.5034 vs −1/2.<br><sub>大数の法則。標準偏差の傾き −0.5023・−0.4990・−0.5034、理論 −1/2。</sub> |
+| [geodesic-atlas](https://github.com/TM-59/geodesic-atlas) | Differential geometry<br><sub>微分幾何学</sub> | Gaussian curvature on the torus's inner equator −1.000000014 vs −1/(r(R − r)) = −1.<br><sub>トーラスの内側の赤道のガウス曲率 −1.000000014、理論 −1。</sub> |
+| [number-garden](https://github.com/TM-59/number-garden) | Number theory<br><sub>数論</sub> | Sieve count π(10⁸) = 5761455 equals the table; π(x)/li(x) = 0.999869082, tending to 1.<br><sub>篩で π(10⁸) = 5761455。π(x)/li(x) = 0.999869082(素数定理)。</sub> |
+| [graph-bench](https://github.com/TM-59/graph-bench) | Graphs & optimisation<br><sub>グラフ・最適化</sub> | Dijkstra and Bellman–Ford match Floyd–Warshall to 3.4 × 10⁻¹⁶ on random graphs.<br><sub>ダイクストラ法・ベルマン–フォード法が全点対の最短路と 3.4 × 10⁻¹⁶ 以内で一致。</sub> |
+
+### Engineering / 工学
+
+| Repository | Field / 分野 | Measured vs theory / 実測と理論 |
+|---|---|---|
+| [beam-bench](https://github.com/TM-59/beam-bench) | Structural mechanics<br><sub>材料力学・構造</sub> | Cantilever tip deflection 13.334000 mm vs PL³/(3EI) = 13.333333 mm.<br><sub>片持ち梁の先端のたわみ 13.334000 mm、理論 13.333333 mm。</sub> |
+| [feedback-lab](https://github.com/TM-59/feedback-lab) | Control engineering<br><sub>制御工学</sub> | Step-response overshoot for ζ = 0.1–0.9 within 8.6 × 10⁻¹¹ of exp(−ζπ/√(1 − ζ²)).<br><sub>2 次系のステップ応答の行き過ぎ量が理論式と 8.6 × 10⁻¹¹ 以内。</sub> |
+| [arm-planner](https://github.com/TM-59/arm-planner) | Robotics<br><sub>ロボット工学</sub> | Two-link arm reach within 4.4 × 10⁻¹⁶ m of the law of cosines, never outside [0.4, 1.6] m.<br><sub>2 リンクの腕の到達距離が余弦定理と 4.4 × 10⁻¹⁶ m 以内。</sub> |
+| [circuit-bench](https://github.com/TM-59/circuit-bench) | Circuit analysis<br><sub>電気回路</sub> | R–2R ladder node voltages within 4.4 × 10⁻¹⁷ E of E / 2^(k−1).<br><sub>R–2R ラダーの節点電圧が E / 2^(k−1) と 4.4 × 10⁻¹⁷ E 以内。</sub> |
+| [signal-bench](https://github.com/TM-59/signal-bench) | Signal processing<br><sub>信号処理</sub> | Spectral peak at the predicted alias for 3073 of 3073 tones; between bins, within 0.016 bin.<br><sub>3073 音すべてでスペクトルの山が予測したエイリアスの位置。ビンの間でも 0.016 ビン以内。</sub> |
+| [heat-flow](https://github.com/TM-59/heat-flow) | Heat transfer<br><sub>伝熱工学</sub> | Composite-wall heat flux 8.433960749 W/m², equal to the series-resistance network.<br><sub>複合壁の熱流束 8.433960749 W/m² が熱抵抗の直列の式と一致。</sub> |
+| [queue-bench](https://github.com/TM-59/queue-bench) | Queueing & systems<br><sub>待ち行列・システム</sub> | M/M/1 at ρ = 0.9: mean time in system 9.899 ± 0.300 vs 1/(μ − λ) = 10.<br><sub>M/M/1(ρ = 0.9)の平均滞在時間 9.899 ± 0.300、理論 10。</sub> |
+| [traffic-flow](https://github.com/TM-59/traffic-flow) | Traffic engineering<br><sub>交通工学</sub> | Godunov shock speed −16.66715 km/h vs (q₂ − q₁)/(k₂ − k₁) = −16.66667 km/h.<br><sub>衝撃波の速さ −16.66715 km/h、理論 −16.66667 km/h。</sub> |
 
 ## Live products / 公開中のサービス
 
@@ -128,7 +165,7 @@ Two public services you can open now. / いま開ける 2 つのサービス。
 <td width="50%" valign="top"><a href="https://soraniwa.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-sound.png" alt="Soraniwa" width="420"></a><br><strong><a href="https://soraniwa.cloud-tm.com/">Soraniwa</a></strong> · Ambient audio / 環境音ミキサー</td>
 </tr></table>
 
-<sub>Updated 2026-12-26 12:09 JST</sub>
+<sub>Updated 2026-12-26 17:53 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
