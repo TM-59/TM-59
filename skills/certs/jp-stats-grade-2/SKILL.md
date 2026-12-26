@@ -1,55 +1,55 @@
 ---
 name: jp-stats-grade-2
-description: Use when preparing for the Japan Statistical Society Certificate Grade 2 (統計検定2級) — descriptive statistics, sampling and experimental design, probability distributions, estimation and hypothesis testing, regression, choosing the right test from the situation, and reading standard normal, t, chi-square and F tables. Also use when writing or verifying practice questions and worked solutions at university-introductory level.
+description: Use when preparing for the Japan Statistical Society Certificate Grade 2 — descriptive statistics, sampling and experimental design, probability distributions, estimation and hypothesis testing, regression, choosing the right test from the situation, and reading standard normal, t, chi-square and F tables. Also use when writing or verifying practice questions and worked solutions at university-introductory level.
 ---
 
-# 統計検定 2 級
+# Japan Statistical Society Certificate Grade 2
 
-結論: **「この状況でどの手法か」を選べることが合否を分ける**。公式の暗記より、データの型(量的・質的、対応の有無、標本の数)から推定・検定の手順を決める判断表を自分で作る。
+Bottom line: **being able to choose "which method for this situation" decides pass or fail**. Rather than memorising formulas, build your own decision table that picks the estimation or test procedure from the type of data (quantitative or qualitative, paired or not, number of samples).
 
-## 試験の構造(統計検定の公式サイトで確認)
+## Exam structure (check on the official site of the certificate)
 
-- CBT 方式、多肢選択。2 級は 90 分、合格は 100 点満点の 60 点以上とされている。問題数・形式は級別案内を確認する。
-- 出題範囲表が正典。大学基礎課程(1〜2 年)の統計学に相当する。
-- 試験中に使える数表(正規分布・t 分布・χ² 分布・F 分布)の読み方に慣れておく。
+- CBT format, multiple choice. Grade 2 is 90 minutes, and passing is said to be 60 or more out of 100. Check the number of questions and the format in the guide for each grade.
+- The syllabus is the source of truth. It corresponds to statistics in the first two years of a university foundation course.
+- Get used to reading the tables you may use in the exam (normal, t, χ² and F distributions).
 
-一次情報: 統計検定 https://www.toukei-kentei.jp/
+Primary source: the Japan Statistical Society Certificate https://www.toukei-kentei.jp/
 
-## 範囲の芯
+## Core of the scope
 
-| 分野 | 押さえること |
+| Area | What to master |
 |---|---|
-| 記述統計 | 分散・標準偏差・変動係数、四分位、相関、データの変換(線形変換で平均・分散がどう変わるか) |
-| データ収集 | 無作為化、層化抽出・集落抽出、実験計画(反復・無作為化・局所管理)、観察研究との違い |
-| 確率 | 条件付き確率、ベイズの定理、期待値と分散の性質、独立 |
-| 分布 | 二項・ポアソン・幾何・正規・指数・一様、正規近似、中心極限定理 |
-| 推定 | 母平均・母比率・母分散の信頼区間、標本の大きさの決め方 |
-| 検定 | 1 標本・2 標本(対応あり/なし)の t 検定、比率の検定、適合度・独立性の χ² 検定、F 検定、第 1 種・第 2 種の誤り、p 値 |
-| 回帰 | 単回帰・重回帰の係数の解釈、決定係数、残差、t 値 |
+| Descriptive statistics | variance, standard deviation, coefficient of variation, quartiles, correlation, transformations of data (how mean and variance change under a linear transformation) |
+| Data collection | randomisation, stratified and cluster sampling, experimental design (replication, randomisation, local control), how it differs from observational studies |
+| Probability | conditional probability, Bayes' theorem, properties of expectation and variance, independence |
+| Distributions | binomial, Poisson, geometric, normal, exponential, uniform, normal approximation, the central limit theorem |
+| Estimation | confidence intervals for the population mean, proportion and variance; choosing the sample size |
+| Testing | one-sample and two-sample (paired/unpaired) t tests, tests of proportions, χ² tests of goodness of fit and independence, the F test, type I and type II errors, p-values |
+| Regression | interpreting coefficients of simple and multiple regression, the coefficient of determination, residuals, t values |
 
-## 学び方
+## How to study
 
-1. **手法選択の判断表**を作る: 目的(推定/検定)× データ型 × 群の数 × 対応の有無 × 母分散既知/未知 → 手法と統計量。
-2. 各手法について「統計量の式 → 従う分布 → 自由度 → 棄却域」を 1 行で言えるようにする。
-3. 数表は自分で引く練習をする(片側/両側、自由度の行の選び方)。
-4. 回帰の出力表(係数・標準誤差・t 値・p 値・決定係数)を読む問題に慣れる。
-5. 公式問題集で時間を計り、誤答は「手法の選択」「計算」「読み取り」に分類する。
+1. Build a **decision table for choosing methods**: goal (estimation/test) × data type × number of groups × paired or not × population variance known/unknown → method and statistic.
+2. For each method, be able to say in one line "formula of the statistic → its distribution → degrees of freedom → rejection region".
+3. Practise looking up the tables yourself (one-sided/two-sided, choosing the row for the degrees of freedom).
+4. Get used to questions that read regression output tables (coefficients, standard errors, t values, p-values, coefficient of determination).
+5. Time yourself on the official workbook, and sort wrong answers into "choice of method", "calculation" and "reading".
 
-## 問題を自作するとき
+## When writing your own questions
 
-- 数値は自作し、答えを統計ソフトやプログラムで**別の方法でも検算**する(公式による計算とライブラリの結果の両方)。
-- 選択肢の誤りは典型的な取り違え(両側と片側、不偏分散と標本分散、自由度 n と n−1)から作る。
+- Make up your own numbers, and **check the answer by another method** with statistical software or a program (both the formula calculation and a library result).
+- Build the wrong options from typical mix-ups (two-sided versus one-sided, unbiased versus sample variance, degrees of freedom n versus n−1).
 
-## 落とし穴
+## Pitfalls
 
-- 「有意でない」を「差がない」と読む。
-- 2 群の比較で、対応のあるデータに独立 2 標本の検定を使う。
-- 信頼区間の解釈(「母数がこの区間に入る確率が 95%」は誤った言い方)。
-- 相関と因果、交絡、選択バイアス。
-- 二項分布の正規近似で連続修正の有無が選択肢を分ける場合がある。
+- Reading "not significant" as "no difference".
+- Using an independent two-sample test on paired data when comparing 2 groups.
+- Interpreting confidence intervals ("the probability that the parameter is in this interval is 95%" is a wrong way to put it).
+- Correlation versus causation, confounding, selection bias.
+- With the normal approximation to the binomial, whether a continuity correction is used can decide between options.
 
-## 自己検証
+## Self-check
 
-- 公式問題集 1 回分を時間内に解き、60% を安定して超えるか。
-- ランダムに選んだ状況説明から、手法・統計量・自由度を 30 秒で言えるか。
-- 回帰の出力表 1 枚から、係数の意味と有意性を説明できるか。
+- Can you solve one full set of the official workbook in time and stay reliably above 60%?
+- From a randomly chosen description of a situation, can you name the method, statistic and degrees of freedom in 30 seconds?
+- From one regression output table, can you explain what the coefficients mean and whether they are significant?
