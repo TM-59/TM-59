@@ -39,8 +39,9 @@ Badges, icons and the divider are a single file each: they use the deeper accent
 | `profile-assets/brand/badge-*.svg` | link badges under the header |
 | `profile-assets/brand/icon-*.svg` | icons on the selected work cards |
 | `profile-assets/brand/scene-index-*.svg`, `scene-orbit-*.svg`, `scene-island-*.svg` | three pseudo-3D scenes under the header, light and dark |
+| `profile-assets/cards/*-light.svg`, `*-dark.svg` | cards that replace the text tables: six areas of work, eighteen models, captions under the simulator clips and the product screenshots |
 
-All of them are hand-written, fixed SVG files: system fonts only, no external references, no scripts.
+The files under `brand/` are hand-written, fixed SVG files; the cards are generated (section 6). All of them use system fonts only, no external references and no scripts.
 They are served from this repository by relative path, and the README adds `?v=` with the first 10 hex digits of the file's SHA-256 so that a changed image gets a new URL and the image cache cannot show the old one.
 
 ## 4. Motion and accessibility
@@ -63,7 +64,26 @@ Three scenes add depth under the flat header. Each one belongs to one lane and u
 The light and dark files are switched by `<picture>` like the header. Motion is CSS only (the beam, the moon, the ripples, the flag and the hop) and stops under `prefers-reduced-motion: reduce`; the still frame keeps the moon and the beam in view.
 The scenes were captured in light and dark, with and without reduced motion, before they were added.
 
-## 6. How the theme was chosen
+## 6. Cards instead of tables
+
+The README used to show the areas of work and the models as plain text tables. They are now small SVG cards, so that they share the palette and the shapes of the header.
+
+| Card | Width | Content | Link |
+|---|---|---|---|
+| Area of work | 272 | title, Japanese title, the tools as outlined chips | none |
+| Model | 408 | repository name, field, one sentence with the value measured against theory | the repository |
+| Caption | 250 / 408 | name, label and one sentence for a simulator clip or a product screenshot | the repository or the service |
+
+- **One card, one image.** A link inside an SVG shown by `<img>` cannot be clicked, so each card is its own image wrapped in a link. The cards are inline images of a fixed width: three areas or two models fit a row on a desktop, and they fall into one column on a phone without shrinking the text.
+- **Clips and screenshots.** An SVG shown by `<img>` cannot load another image, so the simulator clips and the product screenshots stay ordinary images. The clips sit in a three-column table whose caption cards form their own row, so the captions line up although the clips differ in height; clip and card are 250 px wide so that three columns fit the 846 px page. The product captions flow outside the screenshot table, because an image inside a table cell shrinks with the cell on a phone.
+- **Shape.** A rounded card in GitHub's subtle background with a one-pixel border, a bar in the accent colour on the left that fades downward, a faint glow of the same colour in the top right corner, and a small line icon on a tinted square.
+- **Colour.** Science is amber, mathematics blue, engineering teal. The six areas use the four lane colours plus two more that appear only on cards: violet (`#6d28d9` light, `#a78bfa` dark) and green (`#15803d`, `#4ade80`).
+- **Numbers.** In the measured sentence the numbers are set in semibold and the accent colour, so the evidence is what the eye lands on. The sentences and the numbers come from the same data as before; nothing is shown as a bare count.
+- **Text fit.** An SVG cannot load fonts and the viewer's system font decides the widths, so line breaks are placed from a deliberately wide estimate of each character. A number is never split from its operator (`5.6 × 10⁻⁸`, `T_c = 2.2692`), and a last line of two or three characters is avoided. Cards of one kind share one height.
+- **Accessibility.** Text inside an image is not read aloud, so every card's `alt` carries its full content, and each SVG has `role="img"` with a `<title>` and `<desc>`. Cards have no motion.
+- **Generated.** The cards are written by the same generator as the README, from the same values, into `profile-assets/cards/` in light and dark; a card whose repository is renamed or removed is deleted. They were captured in light and dark at a desktop width (846 px) and a phone width (358 px) before they were added, and a test checks that every line stays inside its card.
+
+## 7. How the theme was chosen
 
 Three headers were drawn and captured in light and dark at a desktop width (790 px content) and a phone width (358 px content):
 
