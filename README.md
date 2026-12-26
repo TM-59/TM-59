@@ -12,6 +12,30 @@
 <a href="skills"><img src="profile-assets/brand/badge-skills.svg?v=88559142b9" alt="Skills" height="32" width="112"></a>
 </p>
 
+<table><tr>
+<td width="33%" align="center" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/brand/scene-index-dark.svg?v=20d82d7a64">
+  <img src="profile-assets/brand/scene-index-light.svg?v=004ce3fbb4" alt="Isometric towers of a local index; one lit tower sends a beam to a document card" width="260">
+</picture>
+<br><sub>Local retrieval / 文書検索</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/brand/scene-orbit-dark.svg?v=f3c56ae3dd">
+  <img src="profile-assets/brand/scene-orbit-light.svg?v=5f7ab9715d" alt="A shaded planet over a perspective grid with a moon passing behind and in front" width="260">
+</picture>
+<br><sub>Physics in C / C の物理</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/brand/scene-island-dark.svg?v=2f92649b3b">
+  <img src="profile-assets/brand/scene-island-light.svg?v=0d6c4977e1" alt="An isometric voxel island with water, a tree, a flag and a hopping character" width="260">
+</picture>
+<br><sub>Games / ゲーム</sub>
+</td>
+</tr></table>
+
 <img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
 
 ## Selected work / 主な取り組み
@@ -114,7 +138,7 @@ Interactive models, tested against theory. / 操作して観察、理論と照�
 <td width="50%" valign="top"><a href="https://soraniwa.cloud-tm.com/"><img src="https://github.com/TM-59/TM-59/releases/download/showcase/profile-sound.png" alt="Soraniwa" width="420"></a><br><strong><a href="https://soraniwa.cloud-tm.com/">Soraniwa</a></strong> · Ambient audio / 環境音ミキサー</td>
 </tr></table>
 
-<sub>Updated 2026-12-25 09:03 JST</sub>
+<sub>Updated 2026-12-26 10:19 JST</sub>
 
 <details>
 <summary>Experience &amp; skills / 経歴とスキル</summary>
