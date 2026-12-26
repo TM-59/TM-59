@@ -1,48 +1,48 @@
 ---
 name: jp-registered-security-specialist
-description: Use when preparing for Japan's Registered Information Security Specialist examination (情報処理安全確保支援士試験, SC) run by IPA — the multiple-choice parts (科目A-1 / A-2, formerly 午前I / 午前II) and the descriptive part (科目B, formerly 午後), exemptions, using IPA's published past papers, and turning hands-on security work into written answers. Also use when writing practice questions on web security, cryptography, network and incident response at this level.
+description: Use when preparing for Japan's Registered Information Security Specialist examination (SC) run by IPA — the multiple-choice parts (subjects A-1 / A-2, formerly morning I / morning II) and the descriptive part (subject B, formerly afternoon), exemptions, using IPA's published past papers, and turning hands-on security work into written answers. Also use when writing practice questions on web security, cryptography, network and incident response at this level.
 ---
 
-# 情報処理安全確保支援士試験(SC)
+# Registered Information Security Specialist examination (SC)
 
-結論: **科目A は IPA の公開過去問の反復で取り、科目B は「状況を読んで根拠を書く」練習に時間を使う**。合格後に登録して初めて名称を使える(試験合格と登録は別)。
+Bottom line: **win subject A by repeating IPA's published past papers, and spend time on subject B practising "reading the situation and writing the basis"**. You may use the title only after registering once you pass (passing the exam and registering are separate).
 
-## 試験の構造(年度ごとに IPA の案内で確認)
+## Exam structure (check IPA's guide for each year)
 
-| 区分 | 形式 | 要点 |
+| Part | Format | Key points |
 |---|---|---|
-| 科目A-1(旧 午前I) | 多肢選択 30 問・50 分 | 情報処理技術者試験の共通知識。一定の合格実績などで**免除**がある |
-| 科目A-2(旧 午前II) | 多肢選択 25 問・40 分 | セキュリティ中心の専門知識 |
-| 科目B(旧 午後) | 記述式・150 分、4 問から 2 問を選択 | 事例を読み、原因・対策・設定を字数制限つきで書く |
+| Subject A-1 (formerly morning I) | 30 multiple-choice questions, 50 minutes | common knowledge of the Information Technology Engineers Examination. There is an **exemption** for some earlier passes and similar |
+| Subject A-2 (formerly morning II) | 25 multiple-choice questions, 40 minutes | specialist knowledge centred on security |
+| Subject B (formerly afternoon) | descriptive, 150 minutes, choose 2 of 4 questions | read a case and write causes, countermeasures and settings within word limits |
 
-- 各区分に基準点(満点の 60%)があり、前の区分が基準点未満だと後の区分は採点されない。
-- 実施方式・日程・区分名は変更が続いている(CBT 化、午前/午後から科目A/B への名称変更)。**SC の科目B は 1 区分**で、他の高度試験の B-1 / B-2 とは違う。
+- Each part has a pass mark (60 % of the full mark), and if an earlier part is below its pass mark, the later parts are not scored.
+- The format, schedule and part names keep changing (the move to CBT, the renaming from morning/afternoon to subjects A/B). **Subject B of SC is a single part**, unlike the B-1 / B-2 of other advanced exams.
 
-一次情報: IPA 情報処理技術者試験・情報処理安全確保支援士試験 https://www.ipa.go.jp/shiken/ (試験要綱・シラバス・過去問題と解答例・採点講評を公開)。
+Primary source: IPA, the Information Technology Engineers Examination and Registered Information Security Specialist Examination https://www.ipa.go.jp/shiken/ (publishes the outline, syllabus, past papers with sample answers and scoring comments).
 
-## 学び方
+## How to study
 
-1. **科目A**: 直近の公開過去問を年度単位で解く。同じ論点が繰り返し出題されるので、誤答した肢の「なぜ違うか」を 1 行で書けるまで回す。
-2. **基礎の穴を埋める**: 暗号(共通鍵・公開鍵・ハッシュ・署名・鍵交換)、TLS、認証(パスワード保存、多要素、OAuth/OpenID Connect、パスキー)、Web 脆弱性(OWASP Top 10 の各項目)、ネットワーク(DNS・メール認証 SPF/DKIM/DMARC・ファイアウォール・VPN)、インシデント対応、法令・ガイドライン。
-3. **科目B**: 問題文の設定(構成図・ログ・設定ファイル)から答えの根拠となる記述を探す練習。答案は「問いの語を使い、字数内で、根拠のある一文」にする。採点講評で求められた観点を確認する。
-4. 実務の経験を答案の型に変える: 「何が起きたか → なぜ起きたか(仕組み) → 何をどう変えるか(具体的設定・手順)」。
+1. **Subject A**: solve the most recent published past papers one year at a time. The same points come up repeatedly, so keep going until you can write in one line "why it is wrong" for each option you got wrong.
+2. **Fill the gaps in the basics**: cryptography (symmetric keys, public keys, hashes, signatures, key exchange), TLS, authentication (password storage, multi-factor, OAuth/OpenID Connect, passkeys), web vulnerabilities (each item of the OWASP Top 10), networks (DNS, the mail authentication methods SPF/DKIM/DMARC, firewalls, VPNs), incident response, laws and guidelines.
+3. **Subject B**: practise finding the statements that support the answer in the setting of the question (architecture diagrams, logs, configuration files). Make each answer "a sentence with a basis, using the words of the question, within the word limit". Check the viewpoints asked for in the scoring comments.
+4. Turn practical experience into the shape of an answer: "what happened → why it happened (the mechanism) → what to change and how (specific settings and steps)".
 
-## 問題を自作するとき
+## When writing your own questions
 
-- 正解の根拠を一次情報(IPA・NIST・OWASP・IETF の RFC・JPCERT/CC・法令)の本文と照合する。記事やまとめサイトの説明は入口に留め、根拠にしない。
-- 同じ論点でも場面・数値・選択肢を作り直し、決まり文句の誤答肢を避ける。
-- 版のある資料(OWASP Top 10 の年版、規格の版)は版を明記する。
+- Check the basis of the correct answer against the text of primary sources (IPA, NIST, OWASP, IETF RFCs, JPCERT/CC, laws). Use articles and summary sites only as an entry point, never as the basis.
+- Even for the same point, rebuild the situation, numbers and options, avoiding stock wrong options.
+- For versioned material (the year edition of the OWASP Top 10, the version of a standard), state the version.
 
-## 落とし穴
+## Pitfalls
 
-- **ハッシュと暗号化**、**署名と暗号化**、**認証と認可**の混同。
-- メール認証の 3 方式の役割(送信元 IP、署名、ポリシー)の取り違え。
-- 科目B で一般論を書く。問題文の固有の設定(サーバ名・ポート・ログの時刻)に触れない答えは点にならない。
-- 字数超過・問いと違う語尾(「理由を」に対策で答える)。
-- 年度で変わる日程・方式を古い情報のまま計画する。
+- Confusing **hashing and encryption**, **signing and encryption**, and **authentication and authorisation**.
+- Mixing up the roles of the 3 mail authentication methods (sender IP, signature, policy).
+- Writing generalities in subject B. Answers that do not touch the question's own setting (server names, ports, log times) score nothing.
+- Going over the word limit, or answering in a different form from the question (answering "the reason" with a countermeasure).
+- Planning with outdated information on schedules and formats that change by year.
 
-## 自己検証
+## Self-check
 
-- 科目A の過去問 1 年分を本番時間で解き、両区分で 60% を安定して超えるか。
-- 科目B の過去問 1 問を時間内に解き、IPA の解答例と観点を照らして、外した観点を言語化できるか。
-- 主要な攻撃(XSS、CSRF、SQL インジェクション、SSRF、クレデンシャルスタッフィング)を、仕組み・対策・検知の 3 点で白紙から説明できるか。
+- Can you solve one year of subject A past papers in real exam time and stay reliably above 60 % in both parts?
+- Can you solve one subject B past question in time, compare its viewpoints with IPA's sample answer, and put into words the viewpoints you missed?
+- Can you explain the main attacks (XSS, CSRF, SQL injection, SSRF, credential stuffing) from a blank sheet in 3 points: mechanism, countermeasure and detection?

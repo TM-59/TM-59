@@ -3,8 +3,6 @@
 This repository holds Agent Skills for the languages, technologies and certifications used across this account.
 A skill is a folder with one `SKILL.md`: YAML front matter for discovery, and a Markdown body that an agent (or a person) reads when the task matches.
 
-<sub>このリポジトリの skill 集の仕様。各言語・技術・資格を「使いこなす」ための手順・判断基準・落とし穴を、エージェントにも人にも読める形で置く。</sub>
-
 ## 1. Scope
 
 | Category | Folder | What a skill covers |

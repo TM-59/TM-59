@@ -1,56 +1,56 @@
 ---
 name: jp-patent-attorney
-description: Use when preparing for the Japanese patent attorney examination (弁理士試験) — the short-answer stage (短答), the essay stage (論文 必須・選択) and the oral stage (口述); studying from statutes on e-Gov with the JPO commentary, working past papers under the law in force at the time, building answer-checking tools, and avoiding common traps such as subject minimum scores and law amendments. Also use when writing or checking practice questions and explanations for this exam.
+description: Use when preparing for the Japanese patent attorney examination — the short-answer stage, the essay stage (required and elective) and the oral stage; studying from statutes on e-Gov with the JPO commentary, working past papers under the law in force at the time, building answer-checking tools, and avoiding common traps such as subject minimum scores and law amendments. Also use when writing or checking practice questions and explanations for this exam.
 ---
 
-# 弁理士試験
+# Patent attorney examination
 
-結論: **条文が主教材、公式の過去問が索引、解説は条文で検証する**。正誤の根拠を条・項・号まで戻せることを到達目標にする。
+Bottom line: **the statutes are the main material, the official past papers are the index, and explanations are verified against the statutes**. The goal is to be able to trace every true/false judgement back to the article, paragraph and item.
 
-## 試験の構造(年度ごとに特許庁の受験案内で確認)
+## Exam structure (check the Japan Patent Office's guide for each exam year)
 
-| 段階 | 形式 | 要点 |
+| Stage | Format | Key points |
 |---|---|---|
-| 短答式 | 五肢択一 60 問・3.5 時間 | 特許・実用新案 20、意匠 10、商標 10、条約 10、著作権法・不正競争防止法 10。総合点の基準に加え**科目別の最低基準**(原則 40%)がある |
-| 論文式(必須) | 記述 | 特許・実用新案 2 時間、意匠 1.5 時間、商標 1.5 時間。試験用法文が貸与される。科目ごとの足切りがある |
-| 論文式(選択) | 記述 1.5 時間 | 理工系・法律から 1 科目。選択問題の再編が公表されているので受験年度の公告で確認 |
-| 口述 | 面接 | 特許・実用新案、意匠、商標を各 10 分程度。C 評価が 2 科目以上で不合格 |
+| Short answer | 60 five-option questions, 3.5 hours | patents and utility models 20, designs 10, trademarks 10, treaties 10, copyright law and unfair competition prevention law 10. Besides the total mark there is a **minimum mark per subject** (40 % in principle) |
+| Essay (required) | written | patents and utility models 2 hours, designs 1.5 hours, trademarks 1.5 hours. Exam copies of the statutes are lent. Each subject has a cut-off |
+| Essay (elective) | written, 1.5 hours | one subject from science and engineering or law. A reorganisation of the elective questions has been announced, so check the notice for your exam year |
+| Oral | interview | about 10 minutes each for patents and utility models, designs and trademarks. Two or more C grades mean failure |
 
-短答合格・論文必須合格には一定期間の免除、論文選択には条件つきの免除がある。免除は**願書で申請**する(自動ではない)。
+Passing the short-answer stage or the required essays gives an exemption for a set period, and the elective essay has conditional exemptions. Exemptions must be **applied for in the application form** (they are not automatic).
 
-一次情報: 特許庁「弁理士試験の案内」 https://www.jpo.go.jp/news/benrishi/shiken-annai.html と「試験問題」 https://www.jpo.go.jp/news/benrishi/shiken-mondai/index.html 、条文は e-Gov 法令検索 https://laws.e-gov.go.jp/ 、制度趣旨は特許庁の「工業所有権法(産業財産権法)逐条解説」。
+Primary sources: the Japan Patent Office's guide to the patent attorney examination https://www.jpo.go.jp/news/benrishi/shiken-annai.html and exam papers https://www.jpo.go.jp/news/benrishi/shiken-mondai/index.html ; statutes on the e-Gov law search https://laws.e-gov.go.jp/ ; the purpose of the provisions in the Japan Patent Office's article-by-article commentary on the industrial property laws.
 
-## 学び方(順序)
+## How to study (in order)
 
-1. 受験年度の公告で科目・免除・**法令の基準日**を固定する。
-2. 条文を読み、要件・効果・例外・**準用**を逐条解説で結ぶ。準用の網(どの条が何を準用するか)を表にしておくと短答の肢の半分が速く切れる。
-3. 公式の過去問を本番の時間で解き、**各肢**を条・項・号まで戻して判定する。偶然の正解も根拠を言えなければ誤答扱い。
-4. 論文は「要件 → 事実の当てはめ → 結論」の短い論証単位を条文から作る。出典の分からない定型論証は使わない。
-5. 口述は「結論 → 根拠条文 → 理由 → 例外」を声に出して 1 問 30 秒程度で言う練習を、科目ごとに。
+1. Fix the subjects, the exemptions and the **reference date of the laws** from the notice for your exam year.
+2. Read the statutes, and connect requirements, effects, exceptions and **application mutatis mutandis** with the article-by-article commentary. A table of the network of mutatis mutandis provisions (which article applies what) lets you cut half of the short-answer options quickly.
+3. Solve official past papers in real exam time and judge **each option** by tracing it back to the article, paragraph and item. A lucky correct answer counts as wrong if you cannot state the basis.
+4. For essays, build short units of argument from the statutes: "requirements → applying them to the facts → conclusion". Do not use stock arguments whose source you do not know.
+5. For the oral stage, practise per subject saying aloud "conclusion → basis in the statute → reason → exceptions" in about 30 seconds per question.
 
-## 過去問の扱い
+## Handling past papers
 
-- **出題当時の法律で採点**し、現行法で結論が変わる問は別に印を付ける(改正点を学ぶ教材になる)。
-- 直近 10 年程度から始め、古い年度は改正の影響を確認してから使う。
-- 公式は論文の「論点」と口述の「テーマ」を公表するが、**模範解答は公表しない**。自作の解答は条文で検証し、「公式解答」と呼ばない。
+- **Score them under the law in force when they were set**, and mark separately the questions whose conclusion changes under the current law (they become material for learning the amendments).
+- Start from roughly the last 10 years, and use older years only after checking the effect of amendments.
+- The office publishes the "points at issue" of the essays and the "themes" of the oral stage, but **does not publish model answers**. Verify your own answers against the statutes and do not call them "official answers".
 
-## 問題・解説を自作するとき
+## When writing your own questions and explanations
 
-- 解説の結論は**公式の正解と機械照合**する(枝ごとの判定から組み立てた答えが正解と一致するか)。
-- 解説中の条番号を条文データと照合し、存在しない条・項の引用を 0 にする。
-- 条文の穴埋め・見出し・準用関係の問題は条文から機械的に作れるが、短答の本番形式の判断力は過去問でしか測れない。
-- 小型の言語モデルに短答を解かせても合格水準に届かない。モデルは条文の上で説明させる役に留め、正誤は条文と正解が持つ。
+- **Check the conclusions of explanations against the official answers by machine** (whether the answer built from the judgement of each option matches the correct answer).
+- Check the article numbers in explanations against statute data, bringing citations of non-existent articles or paragraphs to 0.
+- Fill-in-the-blank, heading and mutatis-mutandis questions can be made mechanically from the statutes, but the judgement needed in the real short-answer format can only be measured with past papers.
+- Having a small language model solve the short answers does not reach the pass level. Keep the model to explaining on top of the statutes; the statutes and the correct answers decide right and wrong.
 
-## 落とし穴
+## Pitfalls
 
-- **科目別最低基準**: 得意科目で稼いでも 1 科目が基準未満なら不合格。捨て科目を作らない。
-- **条約**(パリ条約・PCT・TRIPS・マドリッド協定議定書・ハーグ協定)は国内法と書き方が違う。原文の日本語訳と規則まで当たる。
-- **著作権法・不正競争防止法**は工業所有権法と別の論理(無方式主義、行為規制)で、同じ感覚で読むと誤る。
-- **期間の計算**(初日不算入、休日の扱い、優先期間)は肢の定番の罠。条文の起算点を必ず確認する。
-- 法改正の施行日と試験の法令基準日がずれる年がある。
+- **Minimum mark per subject**: even with high marks in your strong subjects, one subject below the minimum means failure. Do not give up on any subject.
+- **Treaties** (the Paris Convention, the PCT, TRIPS, the Madrid Protocol, the Hague Agreement) are written differently from domestic law. Go as far as the Japanese translation of the original text and the regulations.
+- **Copyright law and unfair competition prevention law** follow a different logic from the industrial property laws (no formalities, regulation of conduct), and reading them the same way leads to mistakes.
+- **Calculating periods** (the first day not counted, handling of holidays, priority periods) is a standard trap in the options. Always check the starting point in the statute.
+- In some years the date an amendment takes effect and the reference date of the laws for the exam differ.
 
-## 自己検証
+## Self-check
 
-- 過去問 1 年分を本番時間で解き、総合点と**全科目の最低基準**の両方を満たすか。
-- 誤答した肢を、条文番号を見ずに根拠つきで説明できるか(翌日以降にもう一度)。
-- 論文は答案構成だけの日と全文を書く日を分け、時間内に書き切れるかを測る。
+- Can you solve one year of past papers in real exam time and meet both the total mark and **the minimum mark of every subject**?
+- Can you explain an option you got wrong, with its basis, without looking at the article number (again on a later day)?
+- For essays, separate days for outlining only from days for writing the full text, and measure whether you can finish in time.

@@ -1,46 +1,46 @@
 ---
 name: jp-administrative-scrivener
-description: Use when preparing for Japan's Administrative Scrivener examination (行政書士試験) — the absolute passing criteria with separate minimums, administrative law and Civil Code as the core, the 40-character descriptive questions, the basic-knowledge section, studying statutes and Supreme Court precedents from primary sources, and drilling past questions. Also use when writing or verifying practice questions based on administrative law, the Civil Code, the Constitution or commercial law.
+description: Use when preparing for Japan's Administrative Scrivener examination — the absolute passing criteria with separate minimums, administrative law and Civil Code as the core, the 40-character descriptive questions, the basic-knowledge section, studying statutes and Supreme Court precedents from primary sources, and drilling past questions. Also use when writing or verifying practice questions based on administrative law, the Civil Code, the Constitution or commercial law.
 ---
 
-# 行政書士試験
+# Administrative Scrivener examination
 
-結論: **行政法と民法で合否が決まる**。絶対評価なので、法令等と基礎知識それぞれの基準点を確実に超える計画を立てる。
+Bottom line: **administrative law and the Civil Code decide pass or fail**. It is an absolute evaluation, so plan to clear the pass marks of both the law subjects and basic knowledge with certainty.
 
-## 試験の構造(行政書士試験研究センターの案内で確認)
+## Exam structure (check in the guide of the Administrative Scrivener Examination Research Center)
 
-- 年 1 回・3 時間・60 問、300 点満点。受験資格はない。
-- 法令等科目: 基礎法学、憲法、行政法(行政法の一般的な法理論、行政手続法、行政不服審査法、行政事件訴訟法、国家賠償法、地方自治法)、民法、商法・会社法。形式は 5 肢択一、多肢選択、**記述式(40 字程度)**。
-- 基礎知識科目: 一般知識、行政書士法等の業務関連法令、情報通信・個人情報保護、文章理解。
-- 合格基準は**法令等・基礎知識それぞれの基準点**と**全体の基準点**をすべて満たすこと(絶対評価)。具体的な点数は試験案内で確認する。
-- 法令は試験年度の基準日時点で施行されているものが対象。
+- Once a year, 3 hours, 60 questions, 300 points in total. There are no eligibility requirements.
+- Law subjects: basic jurisprudence, the Constitution, administrative law (general theory of administrative law, the Administrative Procedure Act, the Administrative Complaint Review Act, the Administrative Case Litigation Act, the State Redress Act, the Local Autonomy Act), the Civil Code, commercial law and company law. Formats are 5-option multiple choice, multiple selection, and **descriptive (about 40 characters)**.
+- Basic knowledge subjects: general knowledge, laws related to the work such as the Administrative Scrivener Act, information and communication and personal information protection, reading comprehension.
+- To pass you must meet **the pass marks of both the law subjects and basic knowledge** and **the overall pass mark** (absolute evaluation). Check the exact marks in the exam guide.
+- The laws in scope are those in force at the reference date of the exam year.
 
-一次情報: 一般財団法人 行政書士試験研究センター https://gyosei-shiken.or.jp/ 、条文は e-Gov 法令検索 https://laws.e-gov.go.jp/ 、判例は裁判所の裁判例検索 https://www.courts.go.jp/ 。
+Primary sources: the Administrative Scrivener Examination Research Center https://gyosei-shiken.or.jp/ ; statutes on the e-Gov law search https://laws.e-gov.go.jp/ ; precedents in the courts' case search https://www.courts.go.jp/ .
 
-## 学び方
+## How to study
 
-1. **行政法**(最大の配点): 行政手続法・行政不服審査法・行政事件訴訟法は条文の構造が似ていて違いが問われる。三法の比較表(対象・期間・教示・執行停止)を作る。
-2. **民法**: 総則・物権・債権・親族相続。事例を当事者図にして、要件 → 効果で解く。記述式の多くは民法と行政法から出る。
-3. **記述式**: 問いの要求(誰が・誰に対して・何を根拠に・どのような請求)を 40 字程度に入れる型を練習する。キーワード(法律用語)が採点の手掛かりになる。
-4. **憲法**: 判例の結論と理由づけ(審査基準)を押さえる。
-5. **基礎知識**: 足切りがあるので捨てない。文章理解は確実に取り、業務関連法令は条文で。
+1. **Administrative law** (the largest share of points): the Administrative Procedure Act, the Administrative Complaint Review Act and the Administrative Case Litigation Act have similar structures, and the differences are asked. Make a comparison table of the three (scope, periods, instructions on remedies, stay of execution).
+2. **Civil Code**: general provisions, property, obligations, family and succession. Draw each case as a diagram of the parties and solve it by requirements → effects. Most descriptive questions come from the Civil Code and administrative law.
+3. **Descriptive questions**: practise the pattern of fitting what is asked (who, against whom, on what basis, what claim) into about 40 characters. Keywords (legal terms) are what the scoring looks for.
+4. **Constitution**: master the conclusions and reasoning (standards of review) of the precedents.
+5. **Basic knowledge**: there is a cut-off, so do not give up on it. Secure reading comprehension, and study the work-related laws from the statutes.
 
-## 問題を自作するとき
+## When writing your own questions
 
-- 条文の引用は**試験の基準日時点の版**で照合する。
-- 判例の問は最高裁の裁判要旨(必要なら判決全文)で結論と理由を確認する。予備校の要約を根拠にしない。
-- 記述式の模範解答は、要件と効果が条文・判例から導けることを確認する。
+- Check citations of statutes against **the version as of the exam's reference date**.
+- For questions on precedents, confirm the conclusion and reasoning in the Supreme Court's summary of the judgment (the full judgment if needed). Do not use a cram school's summary as the basis.
+- For model answers to descriptive questions, confirm that the requirements and effects can be derived from the statutes and precedents.
 
-## 落とし穴
+## Pitfalls
 
-- 行政不服審査法と行政事件訴訟法の**期間**(知った日から/処分の日から)の取り違え。
-- 取消訴訟の原告適格・訴えの利益の判例の結論を逆に覚える。
-- 民法の改正(債権法・相続法)前の知識のまま解く。
-- 記述式で、問われていない事情を書いて字数を使い切る。
-- 基礎知識の基準点を軽視して全体点は足りたのに不合格になる。
+- Mixing up the **periods** of the Administrative Complaint Review Act and the Administrative Case Litigation Act (from the day one learned of it / from the day of the disposition).
+- Memorising the conclusions of precedents on standing and legal interest in revocation suits the wrong way round.
+- Solving with knowledge from before the Civil Code amendments (law of obligations, law of succession).
+- Using up the character limit in descriptive questions by writing circumstances that were not asked.
+- Underestimating the basic knowledge pass mark and failing even though the overall score was enough.
 
-## 自己検証
+## Self-check
 
-- 過去問 1 年分を 3 時間で解き、三つの基準点をすべて満たすか。
-- 行政三法の比較表を白紙で再現できるか。
-- 記述式の過去問を 40 字前後で、必要なキーワードを落とさずに書けるか。
+- Can you solve one year of past papers in 3 hours and meet all three pass marks?
+- Can you reproduce the comparison table of the three administrative laws on a blank sheet?
+- Can you write descriptive past questions in about 40 characters without dropping the needed keywords?
