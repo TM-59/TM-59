@@ -1,48 +1,48 @@
 ---
 name: jp-pe-first
-description: Use when preparing for the first-stage Professional Engineer examination in Japan (技術士第一次試験), especially the Information Engineering field (情報工学部門) — the basic subjects, the aptitude subject on engineering ethics and law, the specialised subject, choosing which questions to answer, and checking calculations and legal facts against primary sources. Also use when writing or verifying practice questions for this exam.
+description: Use when preparing for the first-stage Professional Engineer examination in Japan, especially the Information Engineering field — the basic subjects, the aptitude subject on engineering ethics and law, the specialised subject, choosing which questions to answer, and checking calculations and legal facts against primary sources. Also use when writing or verifying practice questions for this exam.
 ---
 
-# 技術士 第一次試験(情報工学部門を中心に)
+# Professional Engineer first-stage examination (mainly the Information Engineering field)
 
-結論: **適性科目(倫理・法令)は確実に取り、基礎科目は得意な群から選び、専門科目は過去問の反復で取る**。各科目に基準点があるので、1 科目も落とさない。
+Bottom line: **secure the aptitude subject (ethics and law), choose the basic subjects from your strongest groups, and win the specialised subject by repeating past papers**. Each subject has a pass mark, so do not fail a single one.
 
-## 試験の構造(日本技術士会の案内で確認)
+## Exam structure (check in the guide of the Institution of Professional Engineers, Japan)
 
-| 科目 | 内容 | 要点 |
+| Subject | Content | Key points |
 |---|---|---|
-| 基礎科目 | 設計・計画、情報・論理、解析、材料・化学・バイオ、環境・エネルギー・技術の 5 群 | 各群から決められた数を選んで解答する |
-| 適性科目 | 技術士法第 4 章(義務・責務)、技術者倫理、関連法規(知的財産、個人情報、公益通報、製造物責任など) | 全問解答。毎年似た論点が出る |
-| 専門科目 | 選んだ部門の専門(情報工学ならアルゴリズム、計算機構成、ネットワーク、セキュリティ、ソフトウェア工学、データベース、情報理論など) | 問題数から選択して解答 |
+| Basic subjects | 5 groups: design and planning; information and logic; analysis; materials, chemistry and biology; environment, energy and technology | answer a set number of questions from each group |
+| Aptitude subject | Chapter 4 of the Professional Engineer Act (obligations and responsibilities), engineering ethics, related laws (intellectual property, personal information, whistleblowing, product liability and so on) | answer every question. Similar points come up every year |
+| Specialised subject | the speciality of the chosen field (for Information Engineering: algorithms, computer architecture, networks, security, software engineering, databases, information theory and so on) | choose from the questions and answer |
 
-- 多肢択一。各科目に合格基準(50% が目安)がある。受験資格はない。
-- 大学で認定された教育課程(JABEE)の修了者は第一次試験が免除される。
-- 合格すると修習技術者となり、第二次試験の受験に必要な実務経験の計算が始まる(経路は複数)。
+- Multiple choice. Each subject has a pass mark (about 50 % as a guide). There are no eligibility requirements.
+- Graduates of accredited university programmes (JABEE) are exempt from the first-stage examination.
+- Passing makes you an Engineer-in-Training, and the count of practical experience needed for the second-stage examination begins (there are several routes).
 
-一次情報: 公益社団法人 日本技術士会 https://www.engineer.or.jp/ (試験案内・過去問題・正答)、技術士法などの条文は e-Gov 法令検索 https://laws.e-gov.go.jp/ 。
+Primary sources: the Institution of Professional Engineers, Japan https://www.engineer.or.jp/ (exam guide, past papers, correct answers); the text of the Professional Engineer Act and other laws on the e-Gov law search https://laws.e-gov.go.jp/ .
 
-## 学び方
+## How to study
 
-1. **適性科目**: 技術士法の「3 義務 2 責務」(信用失墜行為の禁止、秘密保持、名称表示 / 公益確保、資質向上)を条文で読む。倫理の問題は「公益を優先」「説明責任」「法令遵守」の観点で選択肢を切る。
-2. **基礎科目**: 情報・論理(2 進数、論理式、アルゴリズムの計算量)と解析(微分・積分・行列・数値解析の初歩)が計算で確実に取れる群。苦手な群は捨て、選ぶ群を決めておく。
-3. **専門科目**: 過去問の出題分野は毎年近い。分野ごとに計算問題(待ち行列、稼働率、ハミング距離、キャッシュの実効アクセス時間など)を解けるようにする。
-4. 本番時間で過去問を解き、選ぶ問題を素早く決める練習もする。
+1. **Aptitude subject**: read the "3 obligations and 2 responsibilities" of the Professional Engineer Act in the text of the law (no acts that damage credibility, confidentiality, use of the title / securing the public interest, improving competence). For ethics questions, cut the options from the viewpoints of "public interest first", "accountability" and "legal compliance".
+2. **Basic subjects**: information and logic (binary numbers, logical expressions, computational complexity of algorithms) and analysis (the basics of differentiation, integration, matrices and numerical analysis) are groups you can reliably score by calculation. Drop your weak groups and decide in advance which groups to choose.
+3. **Specialised subject**: the areas of past questions are close from year to year. Be able to solve the calculation problems of each area (queues, availability, Hamming distance, the effective access time of a cache and so on).
+4. Solve past papers in real exam time, and also practise deciding quickly which questions to choose.
 
-## 問題を自作するとき
+## When writing your own questions
 
-- 法令の問は条文と照合し、公的機関の文書(ガイドライン等)で確認する。
-- 計算の問は別の方法(プログラム)で検算する。
-- 選択肢の誤りは、条文や定義の典型的な取り違えから作る。
+- Check legal questions against the text of the law and confirm them in documents from public bodies (guidelines and so on).
+- Check calculation questions by another method (a program).
+- Build the wrong options from typical mix-ups of the text of laws and of definitions.
 
-## 落とし穴
+## Pitfalls
 
-- 適性科目を常識で解き、法令の細部(公益通報者保護法の対象、個人情報保護法の定義)で落とす。
-- 基礎科目で解く問題数・群の指定を守らない。
-- 稼働率の直列・並列の計算、2 の補数、浮動小数点の表現の取り違え。
-- 情報分野の用語が年々変わる(新しいセキュリティ・クラウド用語)。過去問だけでなく現行の用語も確認する。
+- Answering the aptitude subject by common sense and losing points on legal details (the scope of the Whistleblower Protection Act, the definitions in the Act on the Protection of Personal Information).
+- Not following the required number of questions and groups in the basic subjects.
+- Mixing up availability in series and in parallel, two's complement, and floating-point representation.
+- Terms in the information field change year by year (new security and cloud terms). Check current terms, not only past papers.
 
-## 自己検証
+## Self-check
 
-- 過去問 1 年分を本番時間で解き、全科目で基準点を超えるか。
-- 技術士法の義務と責務を条文番号つきで言えるか。
-- 専門科目の計算問題を検算込みで時間内に解けるか。
+- Can you solve one year of past papers in real exam time and clear the pass mark in every subject?
+- Can you state the obligations and responsibilities of the Professional Engineer Act with their article numbers?
+- Can you solve the calculation problems of the specialised subject, including the checks, in time?

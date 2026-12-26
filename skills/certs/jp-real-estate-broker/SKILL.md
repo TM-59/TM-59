@@ -1,45 +1,45 @@
 ---
 name: jp-real-estate-broker
-description: Use when preparing for Japan's Real Estate Transaction Specialist examination (宅地建物取引士試験 / 宅建) — the 50-question format, the four areas (権利関係・法令上の制限・税その他・宅建業法), the relative passing line, studying statutes in force on the exam's reference date, and drilling past questions. Also use when writing or verifying practice questions grounded in the Civil Code, the Real Estate Brokerage Act and land-use laws.
+description: Use when preparing for Japan's Real Estate Transaction Specialist examination — the 50-question format, the four areas (rights, legal restrictions, taxes and other, the Real Estate Brokerage Act), the relative passing line, studying statutes in force on the exam's reference date, and drilling past questions. Also use when writing or verifying practice questions grounded in the Civil Code, the Real Estate Brokerage Act and land-use laws.
 ---
 
-# 宅地建物取引士試験(宅建)
+# Real Estate Transaction Specialist examination
 
-結論: **宅建業法で最大限取り、権利関係は深追いしすぎず、法令上の制限は数字の表で取る**。合否は毎年の得点分布で決まる相対的な線なので、過去問の完成度が勝負になる。
+Bottom line: **score as much as possible on the Real Estate Brokerage Act, do not chase rights too deep, and win legal restrictions with tables of numbers**. The pass line is relative, set by each year's score distribution, so how complete your past-paper practice is decides the outcome.
 
-## 試験の構造(不動産適正取引推進機構の案内で確認)
+## Exam structure (check in the guide of the Real Estate Transaction Improvement Organization)
 
-- 四肢択一 50 問・2 時間、年 1 回。受験資格はない。
-- 分野の目安: 権利関係(民法・借地借家法・区分所有法・不動産登記法)、法令上の制限(都市計画法・建築基準法・国土利用計画法・農地法・宅地造成等の規制法・土地区画整理法)、税・その他(不動産取得税・固定資産税・所得税の特例・印紙税・地価公示・鑑定評価・住宅金融支援機構・景品表示法・統計・土地建物)、**宅建業法**(最大の配点)。
-- 登録講習の修了者は 5 問が免除される。
-- 法令は**試験年度の基準日時点**のものが出題される。
+- 50 four-option questions, 2 hours, once a year. There are no eligibility requirements.
+- Rough areas: rights (the Civil Code, the Act on Land and Building Leases, the Act on Building Unit Ownership, the Real Property Registration Act); legal restrictions (the City Planning Act, the Building Standards Act, the National Land Use Planning Act, the Agricultural Land Act, the act regulating residential land development, the Land Readjustment Act); taxes and other (real estate acquisition tax, fixed asset tax, income tax special provisions, stamp duty, official land prices, appraisal, the Japan Housing Finance Agency, the act against misleading representations, statistics, land and buildings); **the Real Estate Brokerage Act** (the largest share of points).
+- Those who completed the registered course are exempt from 5 questions.
+- The laws asked are those **as of the reference date of the exam year**.
 
-一次情報: 一般財団法人 不動産適正取引推進機構 https://www.retio.or.jp/ 、条文は e-Gov 法令検索 https://laws.e-gov.go.jp/ 。
+Primary sources: the Real Estate Transaction Improvement Organization https://www.retio.or.jp/ ; statutes on the e-Gov law search https://laws.e-gov.go.jp/ .
 
-## 学び方
+## How to study
 
-1. **宅建業法**: 免許・宅建士・営業保証金と保証協会・媒介契約・重要事項説明(35 条)・37 条書面・8 種制限・報酬・監督処分。条文の要件を表にし、「誰が・いつまでに・何を」を正確に。
-2. **法令上の制限**: 用途地域ごとの建築制限、建蔽率・容積率の計算、開発許可の面積基準、農地法 3・4・5 条の区別、届出の期限。数字は表で覚える。
-3. **権利関係**: 意思表示・代理・時効・物権変動と対抗要件・抵当権・債務不履行と解除・売買の契約不適合責任・賃貸借と借地借家法・相続。事例を図(当事者と矢印)にして解く。
-4. 過去問を分野別に回した後、年度単位で本番時間を計って解く。
+1. **Real Estate Brokerage Act**: licences, the transaction specialist, business deposits and guarantee associations, brokerage contracts, explanation of important matters (Article 35), the Article 37 document, the 8 restrictions, fees, supervisory dispositions. Tabulate the requirements of the provisions and be exact about "who, by when, what".
+2. **Legal restrictions**: building restrictions per use zone, calculating building coverage and floor area ratios, the area thresholds of development permits, telling Articles 3, 4 and 5 of the Agricultural Land Act apart, notification deadlines. Memorise the numbers as tables.
+3. **Rights**: declarations of intention, agency, prescription, changes in real rights and perfection, mortgages, non-performance and rescission, liability for non-conformity in sales, leases and the Act on Land and Building Leases, succession. Solve cases as diagrams (parties and arrows).
+4. After working past papers by area, solve them one year at a time in real exam time.
 
-## 問題を自作するとき
+## When writing your own questions
 
-- 根拠条文を現行版と**試験の基準日時点の版**の両方で照合し、結論が変わらないことを確かめる。
-- 判例を根拠にする問は、裁判所の公表する裁判要旨で確認する。
-- 数字の問(期間・面積・割合)は条文の数字と一字一句照合する。
+- Check the basis in both the current version and **the version as of the exam's reference date**, and confirm the conclusion does not change.
+- For questions based on precedents, confirm them in the summaries of judgments published by the courts.
+- For questions on numbers (periods, areas, ratios), check against the numbers in the statutes character for character.
 
-## 落とし穴
+## Pitfalls
 
-- 宅建業法の「自ら売主」の 8 種制限は、**業者間取引には適用されない**ものが多い。
-- 重要事項説明(契約前・宅建士が説明)と 37 条書面(契約後・交付)の記載事項の混同。
-- 借地借家法と民法の賃貸借の優先関係、定期借地・定期借家の要件。
-- 開発許可の面積基準は区域(市街化区域・調整区域・非線引き・区域外)で違う。
-- 相続の法定相続分・遺留分の計算で、代襲相続や放棄の扱いを落とす。
-- 法改正のあった年は改正点がそのまま出題されやすい。
+- Many of the 8 restrictions where the broker is "itself the seller" **do not apply to transactions between brokers**.
+- Confusing what goes in the explanation of important matters (before the contract, explained by the transaction specialist) and in the Article 37 document (after the contract, delivered).
+- Which prevails between the Act on Land and Building Leases and leases under the Civil Code, and the requirements of fixed-term land and building leases.
+- The area thresholds of development permits differ by area (urbanisation promotion area, urbanisation control area, unzoned, outside city planning areas).
+- Missing representation by descendants or renunciation when calculating statutory shares and reserved portions in succession.
+- In years with amendments, the amended points tend to be asked directly.
 
-## 自己検証
+## Self-check
 
-- 過去問 1 年分を 2 時間で解き、近年の合格点を上回るか(合格点は年度で変わる)。
-- 宅建業法の分野で正答率 9 割前後を維持できるか。
-- 用途地域の建築制限表を白紙で再現できるか。
+- Can you solve one year of past papers in 2 hours and beat recent pass marks (the pass mark changes by year)?
+- Can you keep a correct-answer rate of around 90 % in the Real Estate Brokerage Act area?
+- Can you reproduce the table of building restrictions per use zone on a blank sheet?

@@ -4,8 +4,6 @@ Each requirement is a contract from [spec.md](spec.md) that an automated test ch
 The tests run outside this repository, because the profile tracks only its Markdown and assets.
 Each test declares the requirement it covers, and a trace report lists any requirement without a test, any test without a requirement, and any reference to an unknown requirement.
 
-<sub>spec.md の決まりのうち、毎回の自動試験で確かめる物の一覧。試験はこの repo の外で回り、要件と試験の対応の抜け・孤立・未知の参照を毎回の報告に出す。</sub>
-
 ## REQ-allowed-files
 
 Only `README.md`, `skills/**/SKILL.md`, `docs/*.md` and the profile assets are tracked.
@@ -42,4 +40,3 @@ The numbers below come from saved local run records. Values that were not measur
 
 Runner time is the cost of running the checks, not a property of the profile. Coverage is not measured.
 
-<sub>保存した実行の記録の値。単体と trace は 306 件・失敗 0・要件 6 件の抜け 0。変更前後の比較(各 3 回)は、画像だけの変更で 152 → 152 件の合格、この文書を足した変更では文書の試験が 1 件増えるので未判定(秒は比べない)。coverage は未測定。</sub>

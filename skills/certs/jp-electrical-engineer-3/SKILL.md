@@ -1,57 +1,57 @@
 ---
 name: jp-electrical-engineer-3
-description: Use when preparing for the Japanese Third-Class Chief Electrical Engineer examination (電験三種 / 第三種電気主任技術者試験) — the four subjects 理論・電力・機械・法規, subject-pass carry-over planning, the AC-circuit mathematics that blocks most beginners, working past papers with calculation checks, and laws and technical standards. Also use when writing or verifying practice questions, worked solutions or reference notes for this exam.
+description: Use when preparing for the Japanese Third-Class Chief Electrical Engineer examination — the four subjects theory, power, machines and law, subject-pass carry-over planning, the AC-circuit mathematics that blocks most beginners, working past papers with calculation checks, and laws and technical standards. Also use when writing or verifying practice questions, worked solutions or reference notes for this exam.
 ---
 
-# 電験三種(第三種電気主任技術者試験)
+# Third-Class Chief Electrical Engineer examination
 
-結論: **理論の数学(複素数・ベクトル・三角関数)を最初に固め、科目合格制を使って計画を分ける**。計算問題は自分で式を立てて数値を出し、公式の正解と一致するまで確かめる。
+Bottom line: **first secure the mathematics of the theory subject (complex numbers, vectors, trigonometric functions), and split the plan using the subject-pass system**. For calculation problems, set up the equations yourself, get the numbers and check until they match the official answer.
 
-## 試験の構造(受験年度の試験センターの案内で確認)
+## Exam structure (check in the exam centre's guide for your exam year)
 
-| 科目 | 中心となる内容 |
+| Subject | Main content |
 |---|---|
-| 理論 | 直流・交流回路、電磁気、電子回路、電気計測 |
-| 電力 | 発電(水力・火力・原子力・再エネ)、変電、送配電、電気材料 |
-| 機械 | 変圧器、誘導機、同期機、直流機、パワーエレクトロニクス、照明・電熱・制御、情報 |
-| 法規 | 電気事業法と関係政省令、電気設備技術基準とその解釈、施設管理の計算 |
+| Theory | DC and AC circuits, electromagnetism, electronic circuits, electrical measurement |
+| Power | generation (hydro, thermal, nuclear, renewables), substations, transmission and distribution, electrical materials |
+| Machines | transformers, induction machines, synchronous machines, DC machines, power electronics, lighting, electric heating, control, information |
+| Law | the Electricity Business Act and related orders, the technical standards for electrical equipment and their interpretation, facility management calculations |
 
-- 各科目は**小問(A 問題)と計算中心の大問(B 問題)**の多肢選択。合格基準は各科目 60 点が目安(調整あり)。
-- **科目合格制**: 合格した科目は一定回数の試験で持ち越せる。年 2 回の実施で、筆記方式と CBT 方式がある。
-- 受験資格はない。
+- Each subject is multiple choice with **short questions (A questions) and calculation-heavy long questions (B questions)**. The pass mark is about 60 points per subject (with adjustment).
+- **Subject-pass system**: passed subjects carry over for a set number of exams. The exam is held twice a year, in a written format and a CBT format.
+- There are no eligibility requirements.
 
-一次情報: 電気技術者試験センター https://www.shiken.or.jp/ (過去問題と解答を公開)、法令は e-Gov 法令検索 https://laws.e-gov.go.jp/ 。
+Primary sources: the Electrical Engineer Examination Center https://www.shiken.or.jp/ (publishes past papers and answers); laws on the e-Gov law search https://laws.e-gov.go.jp/ .
 
-## 学び方
+## How to study
 
-1. **数学の土台**: 複素数の極形式、フェーザ、三角関数の合成、対数(dB)、簡単な微積。ここが曖昧だと理論・機械・電力の計算がすべて止まる。
-2. **理論**を最優先。回路方程式・テブナン・重ね合わせ・三相の Y-Δ 変換を、手で解けるまで反復する。
-3. 機械と電力は「原理 → 等価回路 → 典型計算」の順。単位(kW, kVA, kvar、%インピーダンス)を必ず添えて計算する。
-4. 法規は条文の数値(電圧区分、離隔距離、絶縁抵抗値など)を表で覚え、施設管理の計算(需要率・負荷率・不等率、力率改善)を別に練習する。
-5. 計画例: 1 回目に理論+法規、2 回目に電力+機械のように**科目を分けて受ける**と、各回の学習量が現実的になる。
+1. **Mathematical foundation**: the polar form of complex numbers, phasors, combining trigonometric functions, logarithms (dB), simple calculus. If these are shaky, every calculation in theory, machines and power stops.
+2. Give **theory** top priority. Repeat circuit equations, Thévenin, superposition and the three-phase Y-Δ transformation until you can solve them by hand.
+3. For machines and power, go "principle → equivalent circuit → typical calculation". Always attach units (kW, kVA, kvar, % impedance) in calculations.
+4. For law, memorise the numbers in the regulations (voltage classes, clearances, insulation resistance values and so on) as tables, and practise facility management calculations (demand factor, load factor, diversity factor, power factor correction) separately.
+5. Example plan: **take the subjects in separate sittings**, such as theory + law in the first and power + machines in the second, so the study load for each sitting is realistic.
 
-## 過去問の使い方
+## Using past papers
 
-- 公式の過去問を年度単位で、本番の時間で解く。B 問題は途中式を書き残す。
-- 計算はプログラム(Python 等)でも同じ式で再計算し、公式の正解と照合する。式の立て方の誤りが見つかる。
-- 法規は改正で数値や条番号が変わる。古い年度は現行の条文・技術基準の解釈と突き合わせてから使う。
+- Solve official past papers one year at a time in real exam time. Keep the working for B questions.
+- Recompute the same equations in a program (Python or similar) and compare with the official answers. Mistakes in setting up the equations show up.
+- Numbers and article numbers in law change with amendments. Compare older years with the current text and the current interpretation of the technical standards before using them.
 
-## 問題・解説を自作するとき
+## When writing your own questions and explanations
 
-- 解説の答えと計算を機械で照合する(式を書き、数値が公式の正解と一致すること)。
-- 図(回路・ベクトル図)は自分で描く。公式問題の図や文章を転載しない。
-- 一次資料に当たれなかった事項(取得を拒まれた資料など)は、推測で埋めず「未照合」と明記する。
+- Check the answers and calculations of explanations by machine (write the equations, and the numbers must match the official answer).
+- Draw the figures (circuits, vector diagrams) yourself. Do not copy figures or text from official questions.
+- For points you could not check against primary sources (such as material you were refused access to), do not fill them in by guesswork; mark them "not checked".
 
-## 落とし穴
+## Pitfalls
 
-- **実効値と最大値**、**線間と相**、**単相と三相**の取り違えが計算ミスの大半。
-- **%インピーダンス**の基準容量をそろえずに足し合わせる。
-- 力率改善のコンデンサ容量で、改善前後の無効電力の差を取り違える。
-- 法規の数値を「だいたい」で覚える。選択肢は近い数値で作られている。
-- 単位接頭辞(k, M, m, μ)の桁を落とす。
+- Mixing up **RMS and peak values**, **line and phase**, and **single-phase and three-phase** causes most calculation errors.
+- Adding **% impedances** without bringing them to the same base capacity.
+- In the capacitor size for power factor correction, mixing up the difference in reactive power before and after correction.
+- Memorising the numbers in law "roughly". The options are made with close numbers.
+- Dropping a digit in unit prefixes (k, M, m, μ).
 
-## 自己検証
+## Self-check
 
-- 過去問 1 回分を本番時間で解き、受ける科目それぞれで 60 点を超えるか。
-- 間違えた計算を、解説を見ずに翌日もう一度最後まで解けるか。
-- 法規の数値表を白紙から再現できるか。
+- Can you solve one sitting of past papers in real exam time and score above 60 in each subject you take?
+- Can you solve a calculation you got wrong to the end again the next day without looking at the explanation?
+- Can you reproduce the table of legal numbers from a blank sheet?

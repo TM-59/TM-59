@@ -1,7 +1,5 @@
 # Architecture of this profile repository
 
-<sub>このプロフィールリポジトリの構成。README の自動生成部分と、手で管理する skill 集の関係を説明する。</sub>
-
 ## 1. Layout
 
 ```text

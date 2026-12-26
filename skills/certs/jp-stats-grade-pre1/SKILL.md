@@ -1,56 +1,56 @@
 ---
 name: jp-stats-grade-pre1
-description: Use when preparing for the Japan Statistical Society Certificate Grade Pre-1 (統計検定準1級) — probability theory and distributions, maximum likelihood and Bayesian estimation, testing theory, regression and generalised linear models, multivariate analysis, time series, sampling and design of experiments, and machine-learning basics, including numeric-entry questions. Also use when writing or verifying worked solutions that need derivations and calculation checks at this level.
+description: Use when preparing for the Japan Statistical Society Certificate Grade Pre-1 — probability theory and distributions, maximum likelihood and Bayesian estimation, testing theory, regression and generalised linear models, multivariate analysis, time series, sampling and design of experiments, and machine-learning basics, including numeric-entry questions. Also use when writing or verifying worked solutions that need derivations and calculation checks at this level.
 ---
 
-# 統計検定 準 1 級
+# Japan Statistical Society Certificate Grade Pre-1
 
-結論: **範囲が広いので「導出できる核」と「結果を覚える周辺」を分ける**。数値入力の問題があるため、式を立てて最後の数値まで出す練習が欠かせない。
+Bottom line: **the scope is wide, so separate "the core you can derive" from "the periphery whose results you remember"**. There are numeric-entry questions, so practising setting up the equations and carrying them through to the final number is essential.
 
-## 試験の構造(統計検定の公式サイトで確認)
+## Exam structure (check on the official site of the certificate)
 
-- CBT 方式。選択式に加えて数値入力式の問題がある。試験時間・問題数・合格点は級別案内を確認する(合格は 100 点満点の 60 点以上とされている)。
-- 出題範囲表が正典。2 級の内容を前提に、大学で学ぶ統計の応用までを含む。
+- CBT format. Besides multiple-choice questions there are numeric-entry questions. Check the time, the number of questions and the pass mark in the guide for each grade (passing is said to be 60 or more out of 100).
+- The syllabus is the source of truth. Building on Grade 2, it reaches applied statistics taught at university.
 
-一次情報: 統計検定 https://www.toukei-kentei.jp/
+Primary source: the Japan Statistical Society Certificate https://www.toukei-kentei.jp/
 
-## 範囲の芯
+## Core of the scope
 
-| 分野 | 核(導出できるようにする) | 周辺(結果と使いどころ) |
+| Area | Core (be able to derive) | Periphery (results and when to use them) |
 |---|---|---|
-| 確率・分布 | 期待値・分散の計算、変数変換、積率母関数 | 多変量正規、順序統計量、各分布の関係 |
-| 推定 | 最尤推定、フィッシャー情報量、不偏性・一致性 | ベイズ推定と事前分布、EM アルゴリズム |
-| 検定 | 尤度比検定、検出力 | 多重比較、ノンパラメトリック検定 |
-| 回帰・モデル | 最小二乗の正規方程式、ロジスティック回帰の解釈 | 一般化線形モデル、AIC、正則化(リッジ・ラッソ) |
-| 多変量 | 主成分分析の固有値と寄与率 | 判別分析、クラスター分析、因子分析 |
-| 時系列 | 自己相関、AR(1) の定常条件 | MA・ARMA、季節調整 |
-| 調査・実験 | 層化抽出の分散 | 分散分析、直交表、欠測の扱い |
-| その他 | | 生存時間解析(カプラン・マイヤー)、分割表、機械学習の基礎(交差検証・過学習) |
+| Probability and distributions | computing expectation and variance, change of variables, moment-generating functions | the multivariate normal, order statistics, relations between distributions |
+| Estimation | maximum likelihood, Fisher information, unbiasedness and consistency | Bayesian estimation and priors, the EM algorithm |
+| Testing | likelihood ratio tests, power | multiple comparisons, nonparametric tests |
+| Regression and models | the normal equations of least squares, interpreting logistic regression | generalised linear models, AIC, regularisation (ridge, lasso) |
+| Multivariate | eigenvalues and contribution ratios in principal component analysis | discriminant analysis, cluster analysis, factor analysis |
+| Time series | autocorrelation, the stationarity condition of AR(1) | MA, ARMA, seasonal adjustment |
+| Surveys and experiments | the variance of stratified sampling | analysis of variance, orthogonal arrays, handling missing data |
+| Other | | survival analysis (Kaplan–Meier), contingency tables, machine-learning basics (cross-validation, overfitting) |
 
-## 学び方
+## How to study
 
-1. 2 級の判断表を前提に、尤度・情報量・漸近分布の考え方で全体をつなぐ。
-2. 各分野の核を白紙で導出する(例: 正規分布の母平均・母分散の最尤推定量、AR(1) の自己相関)。
-3. 周辺は「何のための手法か・前提・出力の読み方」を 3 行で書く。
-4. 数値入力に備え、電卓レベルの計算を途中で丸めずに最後まで運ぶ練習をする。
-5. 公式問題集を時間を計って解き、分野ごとの正答率を記録して弱い分野に戻る。
+1. Starting from the Grade 2 decision table, connect everything through likelihood, information and asymptotic distributions.
+2. Derive the core of each area on a blank sheet (for example, the maximum likelihood estimators of the mean and variance of a normal distribution, the autocorrelation of AR(1)).
+3. For the periphery, write in 3 lines "what the method is for, its assumptions, how to read its output".
+4. To prepare for numeric entry, practise carrying calculator-level computations to the end without rounding on the way.
+5. Time yourself on the official workbook, record the correct-answer rate per area and go back to the weak areas.
 
-## 問題・解説を自作するとき
+## When writing your own questions and explanations
 
-- 計算の問は、解説の式とは**別の道筋**(シミュレーション、ライブラリ関数)でも数値を出し、一致を確かめる。
-- 導出の解説は前提(独立性、正則条件、大標本)を明記する。
+- For calculation questions, get the number by **another route** (simulation, library functions) as well as the formula in the explanation, and check that they agree.
+- In derivations, state the assumptions (independence, regularity conditions, large samples).
 
-## 落とし穴
+## Pitfalls
 
-- 不偏推定量と最尤推定量の違い(分散の n と n−1)。
-- 尤度比検定の自由度の数え方。
-- 主成分分析で変数の尺度をそろえるかどうか(相関行列か共分散行列か)。
-- ロジスティック回帰の係数を確率の差として読む(正しくは対数オッズ)。
-- 時系列で非定常な系列に定常モデルを当てはめる。
-- 途中の丸めで数値入力の答えがずれる。
+- The difference between unbiased and maximum likelihood estimators (n versus n−1 in the variance).
+- Counting the degrees of freedom of a likelihood ratio test.
+- Whether to standardise the variables in principal component analysis (correlation matrix or covariance matrix).
+- Reading logistic regression coefficients as differences in probability (they are log odds).
+- Fitting a stationary model to a non-stationary time series.
+- Rounding on the way makes a numeric-entry answer drift.
 
-## 自己検証
+## Self-check
 
-- 公式問題集 1 回分を時間内に解き、60% を安定して超えるか。
-- 核の導出を、教材を見ずに 1 本 10 分以内で書けるか。
-- 分野別正答率の最低値が上がっているか。
+- Can you solve one full set of the official workbook in time and stay reliably above 60%?
+- Can you write each core derivation without looking at the materials, within 10 minutes each?
+- Is the lowest correct-answer rate across areas going up?

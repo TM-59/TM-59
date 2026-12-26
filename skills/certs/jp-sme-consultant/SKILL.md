@@ -1,51 +1,51 @@
 ---
 name: jp-sme-consultant
-description: Use when preparing for Japan's SME Management Consultant examination (中小企業診断士試験) — the first-stage seven subjects with subject-pass carry-over, the second-stage written case studies (組織・マーケティング・生産・財務), finance and accounting calculations, using official SME white papers and statutes, and multi-year study planning. Also use when writing or verifying practice questions for the first stage or practising case-study answers.
+description: Use when preparing for Japan's SME Management Consultant examination — the first-stage seven subjects with subject-pass carry-over, the second-stage written case studies (organisation, marketing, production, finance), finance and accounting calculations, using official SME white papers and statutes, and multi-year study planning. Also use when writing or verifying practice questions for the first stage or practising case-study answers.
 ---
 
-# 中小企業診断士試験
+# SME Management Consultant examination
 
-結論: **1 次は科目合格制を使った複数年計画、2 次は「与件文の根拠に沿って書く」技術**。財務・会計は 1 次・2 次の両方で効くので最初から手を付ける。
+Bottom line: **the first stage is a multi-year plan using the subject-pass system, and the second stage is the skill of "writing along the evidence in the case text"**. Finance and accounting pays off in both stages, so start on it from the beginning.
 
-## 試験の構造(中小企業診断協会の案内で確認)
+## Exam structure (check in the guide of the Japan Small and Medium Enterprise Management Consultants Association)
 
-- **第 1 次試験**: 7 科目の多肢選択 — 経済学・経済政策、財務・会計、企業経営理論、運営管理、経営法務、経営情報システム、中小企業経営・中小企業政策。総得点の基準と、科目ごとの最低基準がある。**科目合格**は一定期間持ち越せる。
-- **第 2 次試験**: 筆記の事例 4 つ(組織・人事、マーケティング・流通、生産・技術、財務・会計)。口述試験の扱いなど制度は年度で変わることがあるので、受験年度の案内で確認する。
-- 合格後、実務補習または実務従事を経て登録する。
+- **First stage**: 7 multiple-choice subjects — economics and economic policy; finance and accounting; business management theory; operations management; business law; management information systems; SME management and SME policy. There is a pass mark for the total and a minimum mark per subject. **Subject passes** carry over for a set period.
+- **Second stage**: 4 written case studies (organisation and HR; marketing and distribution; production and technology; finance and accounting). The system, such as how the oral examination is handled, can change by year, so check the guide for your exam year.
+- After passing, register after practical training or practical work.
 
-一次情報: 一般社団法人 中小企業診断協会 https://www.j-smeca.jp/ (試験案内と過去問題)、中小企業白書・小規模企業白書(中小企業庁 https://www.chusho.meti.go.jp/ )、条文は e-Gov 法令検索。
+Primary sources: the Japan Small and Medium Enterprise Management Consultants Association https://www.j-smeca.jp/ (exam guide and past papers); the White Papers on SMEs and on Small Enterprises (Small and Medium Enterprise Agency https://www.chusho.meti.go.jp/ ); statutes on the e-Gov law search.
 
-## 1 次の学び方
+## Studying for the first stage
 
-1. **財務・会計**: 損益分岐点、キャッシュフロー計算書、正味現在価値・内部収益率、経営分析指標、原価計算。計算は手で解き、表計算で検算する。
-2. **企業経営理論**: 戦略論・組織論・マーケティングの用語と理論の対応。
-3. **運営管理**: 生産管理(工程・在庫・品質)と店舗・販売管理。
-4. **経営情報システム**: IT の基礎から開発手法・セキュリティ・統計。実務経験があっても試験の用語定義に合わせる。
-5. **経営法務**: 会社法・知的財産権・民法の基礎。
-6. **中小企業経営・政策**: 白書の数値の傾向と施策の名前・対象。その年の白書を必ず使う。
-7. 科目合格を使い、得意科目と苦手科目を年ごとに組み合わせる。
+1. **Finance and accounting**: break-even point, cash flow statements, net present value and internal rate of return, financial ratios, cost accounting. Solve the calculations by hand and check them in a spreadsheet.
+2. **Business management theory**: matching the terms and theories of strategy, organisation and marketing.
+3. **Operations management**: production management (processes, inventory, quality) and store and sales management.
+4. **Management information systems**: from IT basics to development methods, security and statistics. Even with practical experience, follow the exam's definitions of terms.
+5. **Business law**: the basics of company law, intellectual property and civil law.
+6. **SME management and policy**: trends in the white paper's numbers and the names and targets of the measures. Always use that year's white paper.
+7. Use subject passes to combine strong and weak subjects year by year.
 
-## 2 次の学び方
+## Studying for the second stage
 
-- 与件文(企業の状況説明)の記述を根拠に、設問の要求(助言・理由・課題)に字数内で答える。一般論ではなく**与件の固有の強み・弱み・機会・脅威**を使う。
-- 事例 IV(財務)は経営分析・CVP・投資の意思決定・キャッシュフローの計算を時間内に正確に解く練習が中心。
-- 公式は模範解答を公表しないため、複数の解答例を比べて「与件のどの文を使ったか」で自己評価する。
+- Using the statements in the case text (the description of the company's situation) as evidence, answer what each question asks (advice, reasons, issues) within the word limit. Use **the case's own strengths, weaknesses, opportunities and threats**, not generalities.
+- Case IV (finance) centres on practising financial analysis, CVP, investment decisions and cash flow calculations accurately in time.
+- Model answers are not published officially, so compare several sample answers and assess yourself by "which sentences of the case did I use".
 
-## 問題を自作するとき
+## When writing your own questions
 
-- 白書・法令・公的資料の該当箇所で照合し、年度を明記する。
-- 計算問題は別の方法で検算する。
-- 同じ型(定義を並べ替えるだけ)の問題を量産しない。場面を変え、判断を問う。
+- Check against the relevant parts of white papers, laws and public documents, and state the year.
+- Check calculation questions by another method.
+- Do not mass-produce questions of the same type (just rearranging definitions). Change the situation and ask for judgement.
 
-## 落とし穴
+## Pitfalls
 
-- 1 次の科目最低基準に 1 科目だけ届かず不合格になる。
-- 中小企業政策を古い白書で覚える。
-- 2 次で与件にない事情を想像で補う。
-- 事例 IV で単位(千円・百万円)や税率の扱いを落とす。
+- Failing the first stage because a single subject misses its minimum mark.
+- Learning SME policy from an old white paper.
+- Filling in circumstances that are not in the case by imagination in the second stage.
+- Slipping on units (thousand yen, million yen) or tax rates in case IV.
 
-## 自己検証
+## Self-check
 
-- 1 次の過去問を科目別に本番時間で解き、総得点と全科目の最低基準を満たすか。
-- 2 次は 80 分で 1 事例を書き切り、各設問の答えに与件の根拠文を対応づけられるか。
-- 財務の計算問題を検算込みで時間内に終えられるか。
+- Can you solve first-stage past papers per subject in real exam time and meet the total and the minimum mark of every subject?
+- In the second stage, can you finish one case in 80 minutes and link each answer to the evidence sentences in the case?
+- Can you finish the finance calculation problems, including the checks, in time?
