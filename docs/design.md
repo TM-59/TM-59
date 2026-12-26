@@ -39,7 +39,7 @@ Badges, icons and the divider are a single file each: they use the deeper accent
 | `profile-assets/brand/badge-*.svg` | link badges under the header |
 | `profile-assets/brand/icon-*.svg` | icons on the selected work cards |
 | `profile-assets/brand/scene-index-*.svg`, `scene-orbit-*.svg`, `scene-island-*.svg` | three pseudo-3D scenes under the header, light and dark |
-| `profile-assets/cards/*-light.svg`, `*-dark.svg` | cards that replace the text tables: six areas of work, eighteen models, captions under the simulator clips and the product screenshots |
+| `profile-assets/cards/*-light.svg`, `*-dark.svg` | generated images: headings, cards for the areas of work, the models, retrieval notes and steps, work in progress, experience rows, captions, and chips for skills |
 
 The files under `brand/` are hand-written, fixed SVG files; the cards are generated (section 6). All of them use system fonts only, no external references and no scripts.
 They are served from this repository by relative path, and the README adds `?v=` with the first 10 hex digits of the file's SHA-256 so that a changed image gets a new URL and the image cache cannot show the old one.
@@ -83,7 +83,26 @@ The README used to show the areas of work and the models as plain text tables. T
 - **Accessibility.** Text inside an image is not read aloud, so every card's `alt` carries its full content, and each SVG has `role="img"` with a `<title>` and `<desc>`. Cards have no motion.
 - **Generated.** The cards are written by the same generator as the README, from the same values, into `profile-assets/cards/` in light and dark; a card whose repository is renamed or removed is deleted. They were captured in light and dark at a desktop width (846 px) and a phone width (358 px) before they were added, and a test checks that every line stays inside its card.
 
-## 7. How the theme was chosen
+## 7. Headings, steps and the experience section as images
+
+Headings and the remaining text blocks are drawn too, so that no part of the page falls back to plain Markdown styling.
+
+| Part | Width | Content | Link |
+|---|---|---|---|
+| Section heading | 408 | icon on a tinted square, English title, Japanese title, a line fading to the right | none (an anchor sits beside it) |
+| Sub-heading | 300 | colour dot, English and Japanese title | none |
+| Note | 272 | one fact about local retrieval (evaluation, operation, privacy) | none |
+| Step | 134 | number, English and Japanese label, an arrow to the next step | none |
+| Experience | 408 | period, kind, industry, four marks (efficiency, automation, ML, AI use) | none |
+| Chip | by text | one skill or document title | its `SKILL.md` or document |
+
+- **Headings stay headings.** Each heading image sits inside `<h1>`, `<h2>` or `<h3>` and its `alt` is the heading text, so the outline is still there for a screen reader. GitHub cannot build an anchor from an image, so each section heading carries its own `<a name>`.
+- **A heading is narrower than the page.** At 408 px it keeps its text size on a phone instead of shrinking with the page width.
+- **Marks instead of a table.** An experience row was seven table columns; a card shows the same row with a filled mark for "yes" and a hollow one for "no", and one legend card explains the marks in both languages.
+- **Chips keep the links.** Every skill title is its own small image wrapped in a link, so the list still leads to each `SKILL.md`.
+- **Same data, same checks.** The values are the ones the text version showed. A test measures every line of every image against its width.
+
+## 8. How the theme was chosen
 
 Three headers were drawn and captured in light and dark at a desktop width (790 px content) and a phone width (358 px content):
 

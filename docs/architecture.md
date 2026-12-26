@@ -24,13 +24,13 @@ Besides Markdown, the repository holds only SVG images under `profile-assets/`: 
 ```mermaid
 flowchart TB
   G["Generator (local, read-only access to repository statistics)"] -->|replaces| A["README: generated part<br/>capabilities, charts, live products"]
-  H["Pull requests by hand"] -->|edit| B["README: skills link section<br/>between markers"]
+  H["Generator's list of experience rows and skill titles"] -->|draws as cards and chips| B["README: experience and skills<br/>between markers"]
   H -->|add| S["skills/**/SKILL.md<br/>docs/*.md"]
   A --- B
 ```
 
 - **Generated part (top).** A local generator counts languages and frameworks across repositories and renders the upper part of the README. It publishes counts and technology names only.
-- **Skills link section (bottom).** Everything between `<!-- skills:start -->` and `<!-- skills:end -->` is maintained through README-only pull requests. The generator copies this block unchanged when it refreshes the upper part.
+- **Experience and skills (bottom).** Everything between `<!-- skills:start -->` and `<!-- skills:end -->` is generated as SVG cards and chips from the generator's list of experience rows and skill titles. Each chip links to its `SKILL.md`; each card's `alt` carries the row's full content. The markers stay so the section can be found by tools.
 - **Other files.** The generator never touches `skills/` or `docs/`.
 
 ## 3. How a change flows
@@ -39,7 +39,7 @@ flowchart TB
 2. Check the file, the commit message and the pull request description for private information (scanner plus reading the diff).
 3. Open a pull request containing only that file.
 4. Check the pull request diff and description again, confirm the diff is identical to what was reviewed locally, then squash-merge and delete the branch.
-5. After a batch of skills is merged, open a README-only pull request that adds their links.
+5. After a batch of skills is merged, add their titles and paths to the generator's skill list; the next refresh draws their chips.
 
 History is linear and ordinary: no force pushes and no rewritten commits.
 
@@ -61,5 +61,5 @@ That is why descriptions name concrete tasks and trigger words, and why bodies s
 |---|---|
 | Private names, hosts, paths, identifiers or credentials in public text | Local scanner on every file, commit message and pull request description, run before commit and before merge |
 | Unexpected files entering the repository | The generator refuses to publish when the tree contains files outside `README.md`, `docs/*.md`, `skills/<category>/<slug>/SKILL.md` and the named SVG files under `profile-assets/` |
-| Generator overwriting hand-written content | The link section is kept by marker; the generator changes the README only through a pull request |
+| README and data drifting apart | The whole README is generated from one set of values; the generator changes it only through a pull request |
 | Stale facts (versions, fees, exam rules) | Skills link to the official source instead of copying changeable details |
