@@ -104,12 +104,12 @@
 </tr>
 <tr>
 <td align="center" valign="middle"><a href="https://github.com/TM-59/time-rider"><img alt="Special relativity / 特殊相対論" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-time-rider.gif" width="250"></a></td>
-<td align="center" valign="middle"><a href="https://github.com/TM-59/quantum-wave-hopper"><img alt="Quantum mechanics / 量子力学" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-quantum-wave-hopper.gif" width="250"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/TM-59/quantum-hopper"><img alt="Quantum mechanics / 量子力学" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-quantum-hopper.gif" width="250"></a></td>
 <td align="center" valign="middle"><a href="https://github.com/TM-59/field-ripple"><img alt="Field theory / 場の理論" src="https://github.com/TM-59/TM-59/releases/download/showcase/physics-field-ripple.gif" width="250"></a></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/TM-59/time-rider"><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/physics-time-rider-dark.svg?v=445b009a0c"><img src="profile-assets/cards/physics-time-rider-light.svg?v=5b9ab25730" alt="time-rider: Ride a 1 g rocket to 4.2 ly: 3.53 yr on board, 5.82 yr on Earth. 1 g で 4.2 光年。船内 3.53 年、地球 5.82 年。" width="250"></picture></a></td>
-<td valign="top"><a href="https://github.com/TM-59/quantum-wave-hopper"><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/physics-quantum-wave-hopper-dark.svg?v=5addefaf71"><img src="profile-assets/cards/physics-quantum-wave-hopper-light.svg?v=0b0f4b606c" alt="quantum-wave-hopper: Tune a barrier for a wave packet; tunnelling matches theory within 0.3%. 障壁を操作。トンネル透過率が理論と 0.3% 以内。" width="250"></picture></a></td>
+<td valign="top"><a href="https://github.com/TM-59/quantum-hopper"><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/physics-quantum-hopper-dark.svg?v=39b52e3dcb"><img src="profile-assets/cards/physics-quantum-hopper-light.svg?v=644f5e3e4c" alt="quantum-hopper: Tune a barrier for a wave packet; tunnelling matches theory within 0.3%. 障壁を操作。トンネル透過率が理論と 0.3% 以内。" width="250"></picture></a></td>
 <td valign="top"><a href="https://github.com/TM-59/field-ripple"><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/physics-field-ripple-dark.svg?v=cf914f9d43"><img src="profile-assets/cards/physics-field-ripple-light.svg?v=610339faea" alt="field-ripple: Push a sine-Gordon kink; it contracts like a relativistic particle. 場のキンクを押す。ローレンツ収縮を確認。" width="250"></picture></a></td>
 </tr>
 </table>
@@ -161,7 +161,7 @@
 <a href="https://soraniwa.cloud-tm.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/service-sound-dark.svg?v=9bd1bc6c2d"><img src="profile-assets/cards/service-sound-light.svg?v=3fcc986ab0" alt="Soraniwa / 環境音ミキサー: Ambient audio for focused work / 集中のための環境音ワークスペース" width="408"></picture></a>
 </p>
 
-<sub>Updated 2026-12-26 20:25 JST</sub>
+<sub>Updated 2026-12-27 13:34 JST</sub>
 
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/heading-more-dark.svg?v=6c7c860c72"><img src="profile-assets/cards/heading-more-light.svg?v=e59b4498ea" alt="Experience & skills / 経歴とスキル" width="408"></picture></summary>
