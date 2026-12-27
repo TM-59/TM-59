@@ -16,7 +16,7 @@ main.c              argument parsing, wiring
 test.c              assertions on model.c, exits non-zero on failure
 ```
 
-Public examples of this layout: `lift-pilot`, `current-swimmer`, `gravity-well`, `relativity-rider`, `quantum-wave-hopper`, `field-ripple` (all small C11 physics programs that run in a terminal).
+Public examples of this layout: `lift-pilot`, `current-swimmer`, `gravity-well`, `relativity-rider`, `quantum-hopper`, `field-ripple` (all small C11 physics programs that run in a terminal).
 
 ## Numerical code
 
