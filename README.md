@@ -51,13 +51,13 @@
 <h2><a name="activity"></a><picture><source media="(prefers-color-scheme: dark)" srcset="profile-assets/cards/heading-activity-dark.svg?v=66162eafca"><img src="profile-assets/cards/heading-activity-light.svg?v=7046ce5057" alt="Languages & activity / 言語と活動" width="408"></picture></h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/languages-dark.svg?v=b949f6d03e">
-  <img src="profile-assets/languages-light.svg?v=88a6b6bf19" alt="Languages by code size" width="495">
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/languages-dark.svg?v=f4832e42eb">
+  <img src="profile-assets/languages-light.svg?v=949fa5ffe7" alt="Languages by code size" width="495">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/contrib-3d-dark.svg?v=dbe5dfcf22">
-  <img src="profile-assets/contrib-3d-light.svg?v=0d0cd0c1fb" alt="3D contribution graph" width="840">
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/contrib-3d-dark.svg?v=0788631fb0">
+  <img src="profile-assets/contrib-3d-light.svg?v=7b039e386a" alt="3D contribution graph" width="840">
 </picture>
 
 <img src="profile-assets/brand/divider.svg?v=78ab0669a7" alt="" width="100%">
